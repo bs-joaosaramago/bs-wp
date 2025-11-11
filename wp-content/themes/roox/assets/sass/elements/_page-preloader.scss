@@ -1,0 +1,539 @@
+.page-preloader {
+	position: relative;
+	top: 50%;
+	left: 50%;
+	width: 18px;
+	height: 18px;
+	margin-top: -9px;
+	margin-left: -9px;
+	&-cover {
+		position: fixed;
+		z-index: 999;
+		top: 0;
+		left: 0;
+		display: block;
+		width: 100%;
+		height: 100%;
+		background-color: #fff;
+	}
+	&__cube {
+		position: relative;
+		float: left;
+		width: 50%;
+		height: 50%;
+		transform: scale(1.1);
+	}
+}
+
+.page-preloader .page-preloader__cube {
+	position: absolute;
+	top: 18px; left: 18px;
+	display: block;
+	width: 18px;
+	height: 18px;
+	background-color:rgb(44,130,178);
+	animation: cssload-spin2 2.4s ease-in-out infinite;
+	-o-animation: cssload-spin2 2.4s ease-in-out infinite;
+	-ms-animation: cssload-spin2 2.4s ease-in-out infinite;
+	-webkit-animation: cssload-spin2 2.4s ease-in-out infinite;
+	-moz-animation: cssload-spin2 2.4s ease-in-out infinite;
+}
+.page-preloader .page-preloader__cube:first-child {
+	top: -18px; left: 0;
+	background-color:rgb(21,126,238);
+	animation: cssload-spin 2.4s ease-in-out infinite;
+	-o-animation: cssload-spin 2.4s ease-in-out infinite;
+	-ms-animation: cssload-spin 2.4s ease-in-out infinite;
+	-webkit-animation: cssload-spin 2.4s ease-in-out infinite;
+	-moz-animation: cssload-spin 2.4s ease-in-out infinite;
+}
+.page-preloader .page-preloader__cube:last-child {
+	top: 18px; left: -18px;
+	background-color:rgb(91,147,178);
+	animation: cssload-spin3 2.4s ease-in-out infinite;
+	-o-animation: cssload-spin3 2.4s ease-in-out infinite;
+	-ms-animation: cssload-spin3 2.4s ease-in-out infinite;
+	-webkit-animation: cssload-spin3 2.4s ease-in-out infinite;
+	-moz-animation: cssload-spin3 2.4s ease-in-out infinite;
+}
+
+
+@keyframes cssload-spin {
+	0% {
+		top: -18px;
+		left: 0;
+		transform: scale(1);
+	}
+	17% {
+		transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: 18px;
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: -18px;
+		transform: scale(1);
+	}
+	83% {
+		transform: scale(.5);
+	}
+	100% {
+		top: -18px;
+		left: 0;
+		transform: scale(1);
+	}
+}
+
+@-o-keyframes cssload-spin {
+	0% {
+		top: -18px;
+		left: 0;
+		-o-transform: scale(1);
+	}
+	17% {
+		-o-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: 18px;
+		-o-transform: scale(1);
+	}
+	50% {
+		-o-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: -18px;
+		-o-transform: scale(1);
+	}
+	83% {
+		-o-transform: scale(.5);
+	}
+	100% {
+		top: -18px;
+		left: 0;
+		-o-transform: scale(1);
+	}
+}
+
+@-ms-keyframes cssload-spin {
+	0% {
+		top: -18px;
+		left: 0;
+		-ms-transform: scale(1);
+	}
+	17% {
+		-ms-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: 18px;
+		-ms-transform: scale(1);
+	}
+	50% {
+		-ms-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: -18px;
+		-ms-transform: scale(1);
+	}
+	83% {
+		-ms-transform: scale(.5);
+	}
+	100% {
+		top: -18px;
+		left: 0;
+		-ms-transform: scale(1);
+	}
+}
+
+@-webkit-keyframes cssload-spin {
+	0% {
+		top: -18px;
+		left: 0;
+		-webkit-transform: scale(1);
+	}
+	17% {
+		-webkit-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: 18px;
+		-webkit-transform: scale(1);
+	}
+	50% {
+		-webkit-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: -18px;
+		-webkit-transform: scale(1);
+	}
+	83% {
+		-webkit-transform: scale(.5);
+	}
+	100% {
+		top: -18px;
+		left: 0;
+		-webkit-transform: scale(1);
+	}
+}
+
+@-moz-keyframes cssload-spin {
+	0% {
+		top: -18px;
+		left: 0;
+		-moz-transform: scale(1);
+	}
+	17% {
+		-moz-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: 18px;
+		-moz-transform: scale(1);
+	}
+	50% {
+		-moz-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: -18px;
+		-moz-transform: scale(1);
+	}
+	83% {
+		-moz-transform: scale(.5);
+	}
+	100% {
+		top: -18px;
+		left: 0;
+		-moz-transform: scale(1);
+	}
+}
+
+@keyframes cssload-spin2 {
+	0% {
+		top: 18px;
+		left: 18px;
+		transform: scale(1);
+	}
+	17% {
+		transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: -18px;
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(.5);
+	}
+	66% {
+		top: -18px;
+		left: 0;
+		transform: scale(1);
+	}
+	83% {
+		transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: 18px;
+		transform: scale(1);
+	}
+}
+
+@-o-keyframes cssload-spin2 {
+	0% {
+		top: 18px;
+		left: 18px;
+		-o-transform: scale(1);
+	}
+	17% {
+		-o-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: -18px;
+		-o-transform: scale(1);
+	}
+	50% {
+		-o-transform: scale(.5);
+	}
+	66% {
+		top: -18px;
+		left: 0;
+		-o-transform: scale(1);
+	}
+	83% {
+		-o-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: 18px;
+		-o-transform: scale(1);
+	}
+}
+
+@-ms-keyframes cssload-spin2 {
+	0% {
+		top: 18px;
+		left: 18px;
+		-ms-transform: scale(1);
+	}
+	17% {
+		-ms-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: -18px;
+		-ms-transform: scale(1);
+	}
+	50% {
+		-ms-transform: scale(.5);
+	}
+	66% {
+		top: -18px;
+		left: 0;
+		-ms-transform: scale(1);
+	}
+	83% {
+		-ms-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: 18px;
+		-ms-transform: scale(1);
+	}
+}
+
+@-webkit-keyframes cssload-spin2 {
+	0% {
+		top: 18px;
+		left: 18px;
+		-webkit-transform: scale(1);
+	}
+	17% {
+		-webkit-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: -18px;
+		-webkit-transform: scale(1);
+	}
+	50% {
+		-webkit-transform: scale(.5);
+	}
+	66% {
+		top: -18px;
+		left: 0;
+		-webkit-transform: scale(1);
+	}
+	83% {
+		-webkit-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: 18px;
+		-webkit-transform: scale(1);
+	}
+}
+
+@-moz-keyframes cssload-spin2 {
+	0% {
+		top: 18px;
+		left: 18px;
+		-moz-transform: scale(1);
+	}
+	17% {
+		-moz-transform: scale(.5);
+	}
+	33% {
+		top: 18px;
+		left: -18px;
+		-moz-transform: scale(1);
+	}
+	50% {
+		-moz-transform: scale(.5);
+	}
+	66% {
+		top: -18px;
+		left: 0;
+		-moz-transform: scale(1);
+	}
+	83% {
+		-moz-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: 18px;
+		-moz-transform: scale(1);
+	}
+}
+
+@keyframes cssload-spin3 {
+	0% {
+		top: 18px;
+		left: -18px;
+		transform: scale(1);
+	}
+	17% {
+		transform: scale(.5);
+	}
+	33% {
+		top: -18px;
+		left: 0;
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: 18px;
+		transform: scale(1);
+	}
+	83% {
+		transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: -18px;
+		transform: scale(1);
+	}
+}
+
+@-o-keyframes cssload-spin3 {
+	0% {
+		top: 18px;
+		left: -18px;
+		-o-transform: scale(1);
+	}
+	17% {
+		-o-transform: scale(.5);
+	}
+	33% {
+		top: -18px;
+		left: 0;
+		-o-transform: scale(1);
+	}
+	50% {
+		-o-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: 18px;
+		-o-transform: scale(1);
+	}
+	83% {
+		-o-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: -18px;
+		-o-transform: scale(1);
+	}
+}
+
+@-ms-keyframes cssload-spin3 {
+	0% {
+		top: 18px;
+		left: -18px;
+		-ms-transform: scale(1);
+	}
+	17% {
+		-ms-transform: scale(.5);
+	}
+	33% {
+		top: -18px;
+		left: 0;
+		-ms-transform: scale(1);
+	}
+	50% {
+		-ms-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: 18px;
+		-ms-transform: scale(1);
+	}
+	83% {
+		-ms-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: -18px;
+		-ms-transform: scale(1);
+	}
+}
+
+@-webkit-keyframes cssload-spin3 {
+	0% {
+		top: 18px;
+		left: -18px;
+		-webkit-transform: scale(1);
+	}
+	17% {
+		-webkit-transform: scale(.5);
+	}
+	33% {
+		top: -18px;
+		left: 0;
+		-webkit-transform: scale(1);
+	}
+	50% {
+		-webkit-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: 18px;
+		-webkit-transform: scale(1);
+	}
+	83% {
+		-webkit-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: -18px;
+		-webkit-transform: scale(1);
+	}
+}
+
+@-moz-keyframes cssload-spin3 {
+	0% {
+		top: 18px;
+		left: -18px;
+		-moz-transform: scale(1);
+	}
+	17% {
+		-moz-transform: scale(.5);
+	}
+	33% {
+		top: -18px;
+		left: 0;
+		-moz-transform: scale(1);
+	}
+	50% {
+		-moz-transform: scale(.5);
+	}
+	66% {
+		top: 18px;
+		left: 18px;
+		-moz-transform: scale(1);
+	}
+	83% {
+		-moz-transform: scale(.5);
+	}
+	100% {
+		top: 18px;
+		left: -18px;
+		-moz-transform: scale(1);
+	}
+}

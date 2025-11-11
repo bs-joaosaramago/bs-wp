@@ -1,0 +1,64 @@
+.site-header{
+	box-shadow: $box__shadow;
+	.home &{
+		box-shadow: none;
+	}
+}
+
+.site-header .header-container {
+	padding: 22px 0 4px;
+	
+	@media (min-width: 768px) {
+		padding: 7px $grid-gutter-width/2 22px ;
+
+		.main-navigation {
+			top: -100px;
+			@include transition(top 0.75s ease);
+
+			&.isStuck {
+			    -webkit-flex: 0 1 100%;
+			    -ms-flex: 0 1 100%;
+			    flex: 0 1 100%;
+			    text-align: center;
+				position: fixed;
+				left: 0;
+				top: 0;
+				width: 100%;
+				z-index: 9999;		
+				margin: 0;	
+				padding: 0 $grid-gutter-width/2;
+			    padding-top: 16px;
+			    padding-bottom: 17px;
+				.site-header.centered &,
+				.site-header.default &{
+					padding-bottom: 0;
+				}
+			    .sub-menu {
+				    margin: 17px 0 0 -23px;
+				}
+				&.has-bar {
+					margin-top: 32px;
+				}
+			}
+		}
+		
+	}
+	.container & {
+		padding-right: 0;
+		padding-left: 0;
+	}
+}
+
+.pseudoStickyBlock {
+	display:none;
+	@include media-breakpoint-up(md) {
+		display: block;
+	}
+}
+
+@import "header/layout-default";
+@import "header/layout-centered";
+@import "header/layout-minimal";
+@import "header/layout-transparent";
+@import "header/top-panel";
+@import "header/logo";

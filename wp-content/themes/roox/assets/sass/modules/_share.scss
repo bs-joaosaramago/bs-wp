@@ -1,0 +1,41 @@
+.share-btns {
+	&__list {
+		.hentry & {
+			float: none;
+			padding-top: 5px;
+			padding-bottom: 15px;
+			@include media-breakpoint-up(md) {
+				float: right;
+				padding-top: 15px;
+			}
+		}
+		.single-post & {
+			float: none;
+			padding-top: 18px;
+		}
+	}
+	&__item {
+		display: inline-block;
+		vertical-align: top;
+		margin-left: 0;
+		margin-right: 10px;
+		@include media-breakpoint-up(md) {
+			margin-right: 0;
+			margin-left: 19px;
+		}
+		.single-post & {
+			margin-right: 19px;
+			margin-left: 0;
+		}
+	}
+	&__link {
+		@include font-size(1.875);
+		line-height: 1em;
+		display: block;
+		width: auto;
+		height: auto;
+		text-align: center;
+		text-decoration: none;
+		opacity: 1;
+	}
+}

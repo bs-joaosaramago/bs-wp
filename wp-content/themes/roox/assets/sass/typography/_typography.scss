@@ -1,0 +1,15 @@
+html {
+	@include font-size(1);
+}
+button,
+input,
+select,
+textarea {
+}
+
+#tm_builder_outer_content .tm_pb_text_align_left p strong{
+	font-weight: 600;
+}
+
+@import "headings";
+@import "copy";

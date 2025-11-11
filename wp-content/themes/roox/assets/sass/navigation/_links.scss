@@ -1,0 +1,13 @@
+a {
+	@include transition(all 0.35s ease);
+	text-decoration: none;
+	&:focus {
+		outline: none;
+	}
+	&:hover,
+	&:active {
+		text-decoration: none;
+		outline: none;
+		@include transition(all 0.3s ease);
+	}
+}

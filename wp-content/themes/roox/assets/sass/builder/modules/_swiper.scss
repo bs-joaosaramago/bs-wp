@@ -1,0 +1,44 @@
+#tm_builder_outer_content {
+	.tm_pb_module.tm_pb_swiper {
+		.swiper-container {
+			padding-bottom: 40px;
+			.swiper-pagination-bullet {
+				width: 15px;
+				height: 15px;
+			}
+			.swiper-button {
+				&-next,
+				&-prev {
+					position: absolute;
+					width: 44px;
+					height: 44px;
+					border-radius: 44px;
+					margin-top: -22px;
+					padding: 0;
+					background-image: none;
+					@include transition(all 0.3s ease);
+					&:before {
+						@include material-icon();
+						line-height: 44px;
+						width: 44px;
+						@include font-size(1.8);
+						text-align: center;
+					}
+				}
+				&-prev {
+					left: 0;
+					&:before {
+						content: '\E314';
+					}
+				}
+				&-next {
+					right: 0;
+					&:before {
+						content: '\E315';
+					}
+				}
+			}
+		}
+	}
+}
+

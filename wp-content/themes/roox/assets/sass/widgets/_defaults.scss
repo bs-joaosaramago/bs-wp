@@ -1,0 +1,212 @@
+.widget {
+	ul {
+		margin-bottom: 0;
+		margin-left: 0;
+		padding: 0;
+		li ul {
+			margin-left: 10px; 
+		}
+	}
+	> ul {
+		> li {
+			&:first-child {
+				margin-top: 0;
+			}
+		}
+	}
+	li {
+		position: relative;
+		margin-left: 1em; 
+		list-style: none;
+		margin-top: 0.667em;
+		> ul {
+			margin-left: 0;
+		}
+	}
+}
+
+.widget_archive,
+.widget_categories,
+.widget_pages,
+.widget_meta,
+.widget_rss,
+.widget_nav_menu {
+	li {
+		margin-left: 0;
+	}
+}
+
+/*--------------------------------------------------------------
+## Widget Calendar
+--------------------------------------------------------------*/
+.widget_calendar {
+	table {
+		margin-bottom: 0;
+	}
+	.calendar_wrap {
+		border: 1px solid $color__border-calendar;
+		padding: 0 10px 15px;
+		@include media-breakpoint-up(xl) {
+			padding: 0 30px 20px;
+		}
+		.footer-area & {
+			border: none;
+		}
+	}
+	caption {
+		margin: 0 -10px 1.5em;
+		@include media-breakpoint-up(xl) {
+			margin: 0 -30px 1.5em;
+		}
+		padding:.7em .5em .6em;
+		text-transform: uppercase;
+		@include font-size(1.25);
+	}
+	tfoot {
+		border-top: 1px solid $color__border-calendar;
+		td {
+			padding-top: 15px;
+		}
+	}
+	tbody td {
+		position: relative;
+		line-height: 24px;
+		a{
+			position: relative;
+			display: inline-block;
+			width: 20px;
+			z-index: 1;
+			@include transition( all 0.5s ease );
+			&::before {
+				content:'';
+				position: absolute;
+				width: 28px;
+				height: 28px;
+				top: -3px;
+				left: -4px;
+				z-index: -1;
+				display:block;
+				margin-left: 0px;
+				border-radius: 100%;
+				@include transition( all 0.3s ease );
+			}
+
+		}
+		&#today::after {
+			content:'';
+			position: absolute;
+			width: 28px;
+			height: 28px;
+			z-index: -1;
+			display:block;
+			top: 50%;
+			left: 50%;
+			margin-left: -14px;
+			margin-top: -16px;
+			border-radius: 100%;
+		}
+	}
+	th, tbody td {
+		padding: .4em 0;
+		text-align: center;
+		@include font-size(0.8125);
+	}
+	#next {
+		text-align: right;
+	}
+	#next a:hover,
+	#prev a:hover {
+		color: $color__calendar_buttons;
+	}
+}
+
+/*--------------------------------------------------------------
+## Widget Tag Cloud
+--------------------------------------------------------------*/
+.tagcloud {
+	a {
+		display: inline-block;
+		margin: 0 16px 8px 0;
+		padding: 0;
+		vertical-align: top;
+		text-decoration: none;
+		.sidebar & {
+			font-size: 18px !important;
+		}
+		&:focus {
+			outline: none;
+		}
+	}
+}
+
+/*--------------------------------------------------------------
+## Widget Recent Posts
+--------------------------------------------------------------*/
+.widget_recent_entries {
+	li {    
+		display: flex;
+		flex-direction: row;
+		flex-wrap: wrap;
+		justify-content: flex-start;
+		align-content: stretch;
+		align-items: flex-start;
+		margin-left: 0;
+		&::before {
+			display: none;
+		}
+		& + li {
+			margin-top: 3.5em;
+		}
+		a {
+			order: 1;    
+			flex: 0 1 auto;
+			align-self: auto;
+			@include font-size(1.625);
+			line-height: 1.2em;
+		}
+		.post-date {
+			order: 0;
+			flex: 0 1 100%;
+			align-self: auto;
+			@include font-size(1.125);
+			margin-bottom: 5px;
+		}
+	}
+}
+
+/*--------------------------------------------------------------
+## Widget Recent Comments
+--------------------------------------------------------------*/
+.widget_recent_comments {
+
+	li {
+		margin-left: 0;
+		a {
+			position: relative;
+			@include font-size(1.625);
+			line-height: 36px;
+			&:before {
+				position: relative;
+				display: block;
+				content: "";
+				margin-top: 1px;
+			}
+		}
+		&::before {
+			display: none;
+		}
+		& + li {
+			margin-top: 1.6em;
+			@include media-breakpoint-up(xl) {
+				margin-top: 3.6em;
+			}
+		}
+	}
+}
+
+/*--------------------------------------------------------------
+## Textwidget
+--------------------------------------------------------------*/
+.textwidget a{
+	@include font-size(1);
+}

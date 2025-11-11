@@ -1,0 +1,181 @@
+/* #Entry Meta */
+.post__cats a,
+.post-featured-content .post__cats a,
+.sticky__label {
+	color: $invert_link_color;
+	background-color: $regular_accent_color_1;
+}
+.post__cats a:hover,
+.post-featured-content .post__cats a:hover {
+	color: $regular_accent_color_1;
+	background-color: $regular_accent_color_2;
+}
+.entry-meta .material-icons,
+.post__tags .material-icons,
+.entry-meta .fa,
+.post__tags .fa {
+	color: @alpha( $regular_accent_color_1, 30 );
+}
+.posted-by a,
+.posted-by__author a,
+.post-featured-content a,
+.post__date a,
+.post__comments a,
+.post__tags a {
+	color: $regular_accent_color_3;
+}
+.posted-by a:hover,
+.posted-by__author a:hover,
+.post-featured-content a:hover,
+.post__date a:hover,
+.post__comments a:hover,
+.post__tags a:hover {
+	color: $regular_accent_color_1;
+	text-decoration: none;
+}
+.posted-by {
+	color: $regular_text_color;
+}
+
+
+.single .post__tags a {
+	color: $regular_accent_color_1;
+}
+.single .post__tags a:hover {
+	color: $regular_accent_color_3;
+}
+
+.invert .post__cats a:hover {
+	color: $regular_link_color;
+	background-color: $invert_accent_color_1;
+}
+
+.single .post__date:before, 
+.single .post__comments:before,
+.blog .post__date:before, 
+.blog .post__comments:before,
+.blog .post__tags:before,
+.archive .post__date:before, 
+.archive .post__comments:before,
+.archive .post__tags:before {
+	background-color: rgb(141,141,143);
+}
+
+.entry-content p strong span {
+	font-weight: $h1_font_weight;
+}
+
+.post_format-post-format-quote blockquote, 
+.single-post blockquote {
+	color: $regular_accent_color_5;
+}
+
+/* #Post Format */
+.format-quote .post-quote {
+	font-size: $h4_font_size{px};
+	color: $regular_h2_color;
+}
+.post-format-link {
+	color: $invert_link_color;
+	background-color: @alpha( $regular_link_hover_color, 78 );
+}
+
+.post-format-link:hover {
+	color: $invert_link_color;
+	background-color: @alpha( $regular_link_color, 78 );
+}
+
+/* Related Posts */
+.single .related-posts .entry-title {
+	color: $regular_h2_color;
+}
+
+/* #Author Bio */
+.post-author__holder {
+	background-color: $invert_accent_color_2;
+}
+.post-author__title {
+	color: $regular_h2_color;
+}
+.post-author__title a:hover {
+	color: $regular_link_hover_color;
+}
+
+/* #Comments */
+.comments-area .comments-title,
+#respond .comment-reply-title {
+	color: $regular_h2_color;
+}
+.comments-area article.comment-body {
+	background-color: rgb(251, 251, 251);
+}
+.comments-area .children {
+	background-color: $invert_accent_color_3;
+}
+.comments-area .comment-content {
+	color: $regular_text_color;
+}
+.comment-metadata .comment-date,
+.comment-metadata .fn {
+	color: $regular_link_hover_color;
+}
+.comment-metadata .comment-date:hover {
+	color: $regular_text_color;	
+}
+.comments-area .comment-date:after {
+	background-color: rgb(141,141,143);
+}
+.comment-reply-link {
+	color: $regular_link_hover_color;
+}
+.comment-reply-link:hover {
+	color: $regular_text_color;
+}
+/* #Comment Reply Link */
+
+#cancel-comment-reply-link {
+	color: $regular_text_color;
+}
+#cancel-comment-reply-link:hover {
+	color: $regular_link_hover_color;
+}
+
+/* Audio Format */
+.format-audio .post-format-audio .post-format-audio-description h5 {
+	font-weight: $breadcrumbs_font_weight;
+	color: $regular_accent_color_1;
+}
+.format-audio .post-format-audio .post-format-audio-header h6 {
+	color: $regular_accent_color_6;
+}
+.format-audio .post-format-audio {
+	background-color: $regular_accent_color_2;
+}
+.format-audio .post-format-audio .mejs-container .mejs-controls,
+.format-audio .mejs-container .mejs-controls {
+	background-color: $regular_accent_color_6;
+}
+.mejs-container .mejs-controls .mejs-time-rail .mejs-time-current  {
+	background-color: $regular_accent_color_1;
+}
+
+/* Qoute format */
+.blog .post_format-post-format-quote blockquote {
+	color: $regular_text_color;
+}
+
+/* Gallery format */
+.post-gallery__button-next, 
+.post-gallery__button-prev {
+	color: $invert_link_color;
+	background-color: $regular_link_hover_color;
+}
+.post-gallery__button-next:hover, 
+.post-gallery__button-prev:hover {
+	color: $regular_accent_color_5;
+	background-color: $invert_link_color;
+}
+
+.post-gallery__caption {
+	color: $invert_accent_color_1;
+}

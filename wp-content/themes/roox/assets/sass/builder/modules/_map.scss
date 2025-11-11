@@ -1,0 +1,29 @@
+#tm_builder_outer_content {
+	.home &{
+		.tm_pb_map{
+			height: 250px;
+			@include media-breakpoint-up(md) {
+				height: 635px;
+			}
+		}
+	}
+	.tm_pb_map{
+		height: 250px;
+		@include media-breakpoint-up(md) {
+			height: 582px;
+		}
+		.gm-style-iw {
+			padding: 10px 5px 5px; 
+			h3 {
+				@include font-size(1.25);
+				margin-bottom: 11px;
+			}
+		}
+		.infowindow {
+			p {
+				margin-bottom: 0;
+				@include font-size(1);
+			}
+		}
+	}
+}

@@ -1,0 +1,49 @@
+#tm_builder_outer_content .tm_pb_tabs_controls li:nth-child(3n+1){
+	border-bottom: 2px solid $regular_accent_color_3;
+}
+#tm_builder_outer_content .tm_pb_tabs_controls li:nth-child(3n+2){
+	border-bottom: 2px solid $regular_accent_color_1;
+}
+#tm_builder_outer_content .tm_pb_tabs_controls li:nth-child(3n+3){
+	border-bottom: 2px solid $regular_accent_color_1;
+}
+#tm_builder_outer_content .tm_pb_tabs_controls li:nth-child(3n+1) a:before{
+	color: $regular_accent_color_3;
+}
+#tm_builder_outer_content .tm_pb_tabs_controls li:nth-child(3n+2) a:before{
+	color: $regular_accent_color_1;
+}
+#tm_builder_outer_content .tm_pb_tabs_controls li:nth-child(3n+3) a:before{
+	color: $regular_accent_color_1;
+}
+
+#tm_builder_outer_content .tm_pb_tabs_controls li.tm_pb_tab_active a:before,
+#tm_builder_outer_content .tm_pb_tabs_controls li:hover a:before{
+	color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .tm_pb_tabs_controls li a {
+	color: $regular_link_hover_color;
+	font-weight: $h2_font_weight;
+	color: $regular_h2_color;
+}
+
+#tm_builder_outer_content .tm_pb_tabs_controls li.tm_pb_tab_active a{
+	color: $regular_link_color;
+}
+
+#tm_builder_outer_content .tm_pb_tabs_controls li:hover:after,
+#tm_builder_outer_content .tm_pb_tabs_controls li.tm_pb_tab_active:after{
+	background-color: $invert_accent_color_2;
+}
+#tm_builder_outer_content .tm_pb_tabs_controls li:hover a,
+#tm_builder_outer_content .tm_pb_tabs_controls li.tm_pb_tab_active a {
+	color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .tm_pb_tabs.tm_pb_module .tm_pb_tabs_controls:before {
+	background-color: $regular_accent_color_3;
+}
+#tm_builder_outer_content .tm_pb_tabs.tm_pb_module .tm_pb_tabs_controls:after {
+	background-color: $regular_accent_color_1;
+}

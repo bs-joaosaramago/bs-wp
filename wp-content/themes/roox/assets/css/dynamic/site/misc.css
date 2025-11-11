@@ -1,0 +1,51 @@
+/* #ToTop button */
+#toTop {
+	color: $invert_accent_color_1;
+	background-color: $regular_link_hover_color;
+}
+#toTop:hover {
+	color: $invert_link_color;
+	background-color: $footer_bg;
+}
+#toTop:before {
+	color: $invert_accent_color_1;
+}
+
+/* #Page Preloader */
+.page-preloader:before {
+	background-color: $regular_accent_color_1;
+}
+
+/* Paginations */
+
+.nav-links a.page-numbers,
+#tm_builder_outer_content .pagination a {
+	font-weight: $h3_font_weight;
+	color: $invert_link_color;
+	background-color: $regular_link_color;
+}
+
+.nav-links a.page-numbers:hover,
+.nav-links a.page-numbers.current,
+#tm_builder_outer_content .pagination .current,
+#tm_builder_outer_content .pagination a.page-numbers:hover {
+	color: $invert_link_color;
+	font-weight: $h3_font_weight;
+	background-color: $regular_link_hover_color;
+}
+
+.invert .nav-links a.page-numbers,
+#tm_builder_outer_content .invert .pagination a.page-numbers {
+	font-weight: $h3_font_weight;
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 40);
+}
+
+.invert .nav-links a.page-numbers:hover,
+.invert .nav-links a.page-numbers.current,
+#tm_builder_outer_content .invert .pagination .current,
+#tm_builder_outer_content .invert .pagination a.page-numbers:hover {
+	color: $invert_link_hover_color;
+	font-weight: $h3_font_weight;
+	background-color: $invert_link_color;
+}

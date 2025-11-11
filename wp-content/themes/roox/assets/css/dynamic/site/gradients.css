@@ -1,0 +1,13 @@
+/* #Gradient */
+.gradient {
+	background: $gradient_color_1;
+	background: -moz-linear-gradient(-35deg, $gradient_color_1 0%, $gradient_color_1 30%, $gradient_color_2 80%);
+	background: -webkit-linear-gradient(-35deg, $gradient_color_1 0%,$gradient_color_1 30%,$gradient_color_2 80%);
+	background: linear-gradient(145deg, $gradient_color_1 0%,$gradient_color_1 30%,$gradient_color_2 80%);
+}
+.gradient_horizontal {
+	background: $gradient_color_1;
+	background: -moz-linear-gradient(180deg, $gradient_color_1 0%, $gradient_color_1 30%, $gradient_color_2 80%);
+	background: -webkit-linear-gradient(180deg, $gradient_color_1 0%,$gradient_color_1 30%,$gradient_color_2 80%);
+	background: linear-gradient(180deg, $gradient_color_1 0%,$gradient_color_1 30%,$gradient_color_2 80%);
+}

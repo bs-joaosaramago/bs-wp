@@ -1,0 +1,19 @@
+#tm_builder_outer_content .tm_pb_module.tm_pb_blurb {
+	background: $invert_accent_color_2; 
+}
+
+#tm_builder_outer_content .tm_pb_module.tm_pb_blurb:hover {
+	background-color: @darken( $invert_accent_color_2, 1% );
+}
+
+#tm_builder_outer_content .tm_pb_module.tm_pb_blurb .tm-pb-icon {
+	color: $regular_link_color;
+}
+
+#tm_builder_outer_content .tm_pb_module.tm_pb_blurb h4 a {
+	color: $regular_h4_color;
+}
+
+#tm_builder_outer_content .tm_pb_blurb_content p {
+	color: $regular_text_color;
+}

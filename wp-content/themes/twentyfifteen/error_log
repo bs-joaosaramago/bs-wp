@@ -1,0 +1,24 @@
+[26-May-2021 00:06:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php on line 10
+[10-Jun-2021 04:13:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php on line 10
+[10-Jun-2021 04:13:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php on line 10
+[30-Aug-2022 18:13:40 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php on line 10
+[30-Aug-2022 18:15:17 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function do_action() in /home4/bluescr9/public_html/wp-content/themes/twentyfifteen/footer.php:23
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentyfifteen/footer.php on line 23
+[08-Sep-2022 20:14:31 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentyfifteen/404.php on line 10

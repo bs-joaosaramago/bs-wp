@@ -1,0 +1,29 @@
+#toTop {
+	display: none;
+	text-decoration: none;
+	position: fixed;
+	bottom: 20px;
+	right: -999em;
+	overflow: hidden;
+	width: 58px;
+	height: 58px;
+	z-index: 999;
+	border-radius: 58px;
+	text-align: center;
+	&:before{
+		@include material-icon();
+		width: 100%;
+		margin: 7px 0 0 0;
+		font-size: 44px;
+		content: "expand_less";
+	}
+	&:focus {
+		outline: none;
+	}
+	@include media-breakpoint-up(sm) {
+		right: 20px;
+	}
+	@include media-breakpoint-up(md) {
+		bottom: 80px;
+	}
+}

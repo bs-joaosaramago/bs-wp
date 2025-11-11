@@ -1,0 +1,31 @@
+#tm_builder_outer_content {
+	.tm_pb_button{
+		text-decoration: none;
+		@include btn;
+		@include border-radius;
+		@include font-size(1.125);
+		font-weight: 500;
+		@include media-breakpoint-down(md) {
+			@include font-size(1);
+		}
+		@include transition(all 0.35s ease);
+		&:hover {
+			text-decoration: none;
+			@include btn;
+			@include transition(all 0.3s ease);
+		}
+		&:focus {
+			outline: none;
+			box-shadow: 0 0 10px;
+			@include transition(all 0.3s ease);
+		}
+		&-fullwidth {
+			width: 100%;
+		}
+	}
+}
+
+#tm_builder_outer_content .invert .tm_pb_button {
+	border: 2px solid;
+	padding: 18px 39px;
+}

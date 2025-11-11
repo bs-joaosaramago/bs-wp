@@ -1,0 +1,8 @@
+[01-Mar-2025 15:30:16 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function have_posts() in /home4/bluescr9/public_html/wp-content/themes/roox/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/roox/index.php on line 15
+[01-Mar-2025 15:30:28 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function have_posts() in /home4/bluescr9/public_html/wp-content/themes/roox/index.php:15
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/roox/index.php on line 15

@@ -1,0 +1,59 @@
+#tm_builder_outer_content .tm_pb_slider p{
+	font-weight: $h6_font_weight;
+}
+#tm_builder_outer_content .tm_pb_slider.invert .tm_pb_more_button{
+	color: $regular_accent_color_1;
+	background-color: $invert_accent_color_1;
+}
+
+#tm_builder_outer_content .tm_pb_slider.invert .tm_pb_more_button_invert {
+	color: $regular_accent_color_5;
+	background-color: $invert_link_color;
+}
+#tm_builder_outer_content .tm_pb_slider.invert .tm_pb_button:hover, #tm_builder_outer_content .tm_pb_slider.invert .tm_pb_more_button_invert:hover, #tm_builder_outer_content .tm-pb-controllers a:hover,
+#tm_builder_outer_content .tm-pb-controllers .tm-pb-active-control {
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 40);
+	box-shadow: 0 0 10px @alpha($invert_link_color, 40);;
+}
+
+#tm_builder_outer_content .tm-pb-arrow-prev, 
+#tm_builder_outer_content .tm-pb-arrow-next {
+	color: $regular_accent_color_6;
+	background-color: @alpha($regular_accent_color_6, 40);
+
+}
+#tm_builder_outer_content .tm-pb-arrow-prev:hover, 
+#tm_builder_outer_content .tm-pb-arrow-next:hover{
+	color: $invert_link_color;
+	background-color: @alpha( $invert_link_color, 50 );
+	
+}
+
+body #tm_builder_outer_content .tm_pb_slider .tm-pb-arrow-prev:before,
+body #tm_builder_outer_content .tm_pb_slider .tm-pb-arrow-next:before {
+	color: $invert_link_color;
+}
+
+#tm_builder_outer_content .tm_pb_swiper .swiper-pagination-bullet {
+	background-color: $regular_link_color;
+}
+#tm_builder_outer_content .tm_pb_swiper .swiper-pagination-bullet:hover,
+#tm_builder_outer_content .tm_pb_swiper .swiper-pagination-bullet-active {
+	background-color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .tm_pb_module.tm_pb_swiper .swiper-container .swiper-button-next,
+#tm_builder_outer_content .tm_pb_module.tm_pb_swiper .swiper-container .swiper-button-prev,
+#tm_builder_outer_content .tm_pb_brands_showcase_module__wrapper .swiper-container .swiper-button-next,
+#tm_builder_outer_content .tm_pb_brands_showcase_module__wrapper .swiper-container .swiper-button-prev {
+	color: $invert_link_color;
+	background-color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .tm_pb_module.tm_pb_swiper .swiper-container .swiper-button-next:hover,
+#tm_builder_outer_content .tm_pb_module.tm_pb_swiper .swiper-container .swiper-button-prev:hover,
+#tm_builder_outer_content .tm_pb_brands_showcase_module__wrapper .swiper-container .swiper-button-next:hover,
+#tm_builder_outer_content .tm_pb_brands_showcase_module__wrapper .swiper-container .swiper-button-prev:hover {
+	background-color: $regular_link_color;
+}

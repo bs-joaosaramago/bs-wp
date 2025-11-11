@@ -1,0 +1,85 @@
+.mptt-shortcode-wrapper table.mptt-shortcode-table thead tr.mptt-shortcode-row th {
+	color: $invert_text_color;
+}
+.mptt-shortcode-wrapper table.mptt-shortcode-table thead tr.mptt-shortcode-row th:first-child {
+	background-color: $regular_accent_color_1;
+}
+.mptt-shortcode-wrapper table.mptt-shortcode-table thead tr.mptt-shortcode-row th {
+	font-family: @font_family($button_font_family);
+	font-weight: $button_font_weight;
+	background-color: $regular_accent_color_3;	
+}
+
+.mptt-shortcode-wrapper table.mptt-shortcode-table tbody tr:nth-child(2n+2) td.mptt-shortcode-hours{
+	background-color: $regular_accent_color_1;
+}
+
+.mptt-shortcode-wrapper table.mptt-shortcode-table tbody tr:nth-child(2n+2) {
+	background-color: $invert_accent_color_1;
+}
+
+.single-mp-event .mptt-main-wrapper .mptt-content {
+	background-color: $invert_accent_color_2;
+}
+
+.mptt-main-wrapper .event-title {
+	font-style: $h2_font_style;
+	font-weight: $h2_font_weight;
+	font-size: @font_size($h2_font_size, multiple, ceil, 0.8)px;
+	line-height: $h2_line_height;
+	font-family: @font_family( $h2_font_family );
+	letter-spacing: $h2_letter_spacing{px};
+	color: $regular_text_color;
+}
+
+.mptt-sidebar .mptt-widget p {
+	color: $regular_text_color;
+}
+
+.mptt-container .widgettitle {
+	font-style: $h4_font_style;
+	font-weight: $h4_font_weight;
+	font-size: @font_size($h4_font_size, multiple, ceil, 0.8)px;
+	line-height: $h4_line_height;
+	font-family: @font_family( $h4_font_family );
+	letter-spacing: $h4_letter_spacing{px};
+	color: $regular_h4_color;
+}
+.mptt-container .widgettitle:before {
+	background-color: $regular_accent_color_1;
+}
+
+.mptt-menu.mptt-navigation-select{
+	background-color: $regular_accent_color_1;
+	color: $invert_text_color;
+}
+
+#content .upcoming-events-widget .mptt-widget.events-list .event {
+	border-color: $regular_link_color;
+	color: $regular_text_color;
+	background-color: $invert_accent_color_2;
+}
+
+.mptt-widget.events-list .column-title:before, .mptt-widget.events-list .timeslot:before,
+.single .events-list .event:before {
+	color: $regular_accent_color_1;
+}
+
+.widget_recent_entries ul li.event {
+	color: $invert_text_color;
+	background-color: $regular_accent_color_1;
+	border-top: 6px solid $regular_accent_color_5;
+}
+
+.widget_recent_entries ul li.event .post-date,
+.widget_recent_entries ul li.event .event-link {
+	color: $invert_text_color;
+}
+
+.widget_recent_entries ul li.event .event-link:hover {
+	color: $regular_accent_color_3;
+}
+
+.single-mp-column .event.mptt-theme-mode-event:before {
+	color: $regular_accent_color_2;
+}

@@ -1,0 +1,197 @@
+#tm_builder_outer_content .tm_pb_cherry_team {
+
+	.template-default {
+		.team-listing_desc {
+			margin-bottom: 20px;
+			padding: 0 20px;
+		}
+		.team-listing_socials .team-socials {
+			padding-top: 0;
+		}
+		.team-item {
+			padding-bottom: 40px;
+			@include media-breakpoint-up(md) {
+				padding-bottom: 52px;
+			}
+			@include media-breakpoint-down(xl) {
+				padding-left: 10px;
+				padding-right: 10px;
+			}
+		}
+	}
+
+	.team-item {
+		@include media-breakpoint-down(xs) {
+			padding-left: 0;
+			padding-right: 0;
+		}
+	}
+
+	.team {
+		&-listing {
+			text-align: center;
+			&_photo{
+				a{
+					line-height: 0;
+					display: block;
+					overflow: hidden;
+					@include hover_image();
+				}
+			}
+			&_name {
+				margin: 27px 0 2px;
+			}
+			&_position {
+				margin-bottom: 20px;
+			}
+			&_desc {
+				line-height: 1.5em;
+				margin-bottom: 33px;
+			}
+			&_name,	&_position, &_desc, .btn.btn-primary {
+				@include media-breakpoint-down(xs) {
+					margin-left: 40px;
+					margin-right: 40px;
+				}
+			}
+			.team-socials_item{
+				margin-right: 10px;
+			}
+		}
+		&-socials {
+			&_link {
+				height: 30px;
+				display: inline-block;
+				overflow: hidden;
+			}
+			padding-top: 20px;
+			& .team-socials_item a:hover {
+				opacity: 0.7;
+			}
+			&_icon{
+				display: inline-block;
+				line-height: 1em;
+				@include font-size(1.875);
+			}
+		}
+	}
+	.nav-links {
+		a.page-numbers {
+			padding: 0; 
+			border-radius: 60px;
+			line-height: 62px;	
+			border: none;
+			@include font-size(1.25);
+		}
+	}
+	.cherry-team-filter {
+		.cherry-team-filter_item.active a:hover{
+			opacity: 1;
+		}
+		.cherry-team-filter_item a:hover{
+			opacity: 0.7;
+		}
+	}
+	.team-ajax-pager {
+		text-align: center;
+	}
+}
+.cherry-team-row {
+	margin-left: -$grid-gutter-width / 2;
+	margin-right: -$grid-gutter-width / 2;
+}
+.col_xs_1,.col_xs_2,.col_xs_3,.col_xs_4,.col_xs_5,.col_xs_6,.col_sm_1,.col_sm_2,.col_sm_3,.col_sm_4,.col_sm_5,.col_sm_6,.col_md_1,.col_md_2,.col_md_3,.col_md_4,.col_md_5,.col_md_6,.col_lg_1,.col_lg_2,.col_lg_3,.col_lg_4,.col_lg_5,.col_lg_6,.col_xl_1,.col_xl_2,.col_xl_3,.col_xl_4,.col_xl_5,.col_xl_6 {
+	padding-left: $grid-gutter-width / 2;
+	padding-right: $grid-gutter-width / 2;
+}
+
+.single-team {
+	.team-single-item {
+		padding: 10px;
+			@include media-breakpoint-up(sm) {
+				padding: 50px;
+			}
+		overflow: hidden;
+		margin-bottom: 50px;
+		.team-photo {
+			float: none;
+			padding: 0;
+		}
+		.position:before{
+			display: none;
+		}
+		.team-member-name {
+			margin-bottom: 10px;
+			margin-top: 60px;
+		}
+		.team-socials {
+			margin-bottom: 20px;
+			padding: 0;
+			&_link{
+				width: auto;
+				height: auto;
+			}
+			i {
+				@include font-size(2.25);
+			}
+			a:hover{
+				opacity: .7;
+			}
+		}
+		.team-meta {
+			float: none;
+			padding: 0;
+		}
+		.team-meta .team-contact-info {
+			.team-macros {
+				position: relative;
+				box-sizing: border-box;
+				padding: 15px; 
+					@include media-breakpoint-up(sm) {
+						padding: 25px; 
+					}
+				margin-top: 20px;
+				&:first-child {
+					margin-top: 0;
+				}
+				span {
+					padding-left: 0;
+						@include media-breakpoint-up(sm) {
+							padding-left: 60px;
+						}
+					&:before {
+						position: absolute;
+						display: none;
+						text-align: center;
+						@include media-breakpoint-up(sm) {
+							top: 10px;
+							left: 20px;
+							display: block;
+							@include font-size(2.25);
+						}
+					}
+				}
+			}
+		}
+	}
+}
+.post-type-archive-team {
+	.team-listing_item {
+		.team-listing_name {
+			margin: 15px 0; 
+		}
+		.team-socials {
+			&_icon {
+				font-size: 32px; 
+			}
+		}
+		.team-listing_photo {
+			margin-bottom: 20px; 
+			a {
+				display: block;
+				overflow: hidden;
+				@include hover_image();
+			}
+		}
+	}
+}

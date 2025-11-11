@@ -1,0 +1,37 @@
+#tm_builder_outer_content .tm_pb_button {
+	color: $invert_accent_color_1;
+	background-color: $regular_link_color ;
+}
+
+#tm_builder_outer_content .tm_pb_button:after {
+	color: $invert_accent_color_1;
+}
+
+#tm_builder_outer_content .tm_pb_button:hover {
+	background-color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .tm_pb_button:hover:after {
+	color: $regular_accent_color_1;
+}
+
+#tm_builder_outer_content .tm_pb_module.tm_pb_swiper .swiper-container .btn:hover {
+	color: $invert_link_color;
+	box-shadow: 0 0 10px $regular_link_hover_color;
+	background-color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .invert .tm_pb_button,
+#tm_builder_outer_content .invert .btn.btn-primary,
+#tm_builder_outer_content .invert .tm_pb_button:focus,
+#tm_builder_outer_content .invert .btn.btn-primary:focus {
+	color: white;
+	background-color: transparent;
+	border-color: invert_link_color;
+}
+
+#tm_builder_outer_content .invert .tm_pb_button:hover,
+#tm_builder_outer_content .invert .btn.btn-primary:hover {
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 30);
+}

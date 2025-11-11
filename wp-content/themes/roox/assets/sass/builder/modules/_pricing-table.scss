@@ -1,0 +1,94 @@
+#tm_builder_outer_content {
+	.tm_pb_column_4_4 {
+		.tm_pb_pricing_table {
+			.position-one-right-sidebar & {
+				@include media-breakpoint-down(lg) {
+					width: 100%;
+				}
+			}
+			.tm_pb_pricing_table_button.tm_pb_button{
+				border: none;
+			}
+		}
+	}
+	.tm_pb_pricing.tm_pb_module {
+		div.tm_pb_pricing {
+			&_table {
+				@include media-breakpoint-down(lg) {
+					margin-top: 0;
+				}
+				padding: 20px 50px;
+				@media (max-width: 1550px) {
+					padding: 20px 10px 30px;
+				}
+				&.tm_pb_featured_table {
+					padding: 51px 70px 89px;
+					@media (max-width: 1550px) {
+						padding: 20px 20px 50px;
+					}
+				}
+			}
+			&_heading {
+				padding: 0;
+				margin-bottom: 26px; 
+				.tm_pb_pricing_title {	
+					line-height: 1.337em;
+					margin-top: 29px;
+					margin-bottom: 12px;
+					padding-bottom: 0;
+				}
+			}
+			&_content {
+				padding: 30px 0;
+				.tm_pb_pricing {
+					li { 
+						border-bottom: 1px solid;
+						&:last-child {
+							border-bottom: none;
+						}
+						&:before {
+							display: none;
+						}
+					}
+				}
+				&_top {
+					width: 182px;
+					height: 182px;
+					margin: 0 auto;
+					text-align: center;
+					border-radius: 100%;
+					overflow: hidden;
+					padding-bottom: 0;
+					.tm_pb_tm_price {
+						display: flex;
+						flex-direction: row;
+						flex-wrap: wrap;
+						justify-content: center;
+						align-content: center;
+						align-items: center;
+						text-align: center;
+						height: 100%;
+						.tm_pb_frequency{
+							order: 0;
+							flex: 0 1 100%;
+							align-self: auto;
+							@include font-size(1);
+						}
+						.tm_pb_sum, .tm_pb_dollar_sign {
+							order: 1;
+							flex: 0 1 auto;
+							align-self: auto;
+							@include font-size(1.875);
+							margin: 0;
+							position: relative; 
+							line-height: 1.2em;
+						}
+					}
+				}
+			}
+		}
+		.tm_pb_best_value {
+			@include font-size(1.125);
+		}
+	}
+}

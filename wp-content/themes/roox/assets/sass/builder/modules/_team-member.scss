@@ -1,0 +1,27 @@
+#tm_builder_outer_content {
+	.tm_pb_team_member.tm_pb_module {
+		.tm_pb_team_member_image {
+			img{
+				width: 100%;
+			}
+		}
+		.tm_pb_team_member_name {
+			@include font-size(1.25);
+			@include media-breakpoint-up(xl) {
+				@include font-size(1.875);
+			}
+			margin-bottom: 0;
+			a:hover {
+				opacity: 0.65;
+			}
+		}
+		.tm_pb_team_member_description {
+			overflow: hidden;
+			padding: 19px 10px;
+		}
+		.tm_pb_member_position {
+			margin-bottom: 20px;
+		}
+		.tm_pb_member_social_links {}
+	}
+}

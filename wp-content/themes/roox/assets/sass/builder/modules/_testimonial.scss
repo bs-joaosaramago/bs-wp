@@ -1,0 +1,56 @@
+#tm_builder_outer_content {
+	.tm_pb_testimonial:before{}
+	.tm_pb_testimonial.tm_pb_module {
+		display: flex;
+		flex-direction: column;
+		&::before {
+			order: 1;
+			@include font-size(1.875);
+			margin: 0 0 15px;
+			@include media-breakpoint-up(md) {
+				margin: 0 0 29px;
+			}
+		}
+		.tm_pb_testimonial_portrait {
+			order: 0;
+			width: 135px;
+			height: 135px;    
+			margin: 0 auto 20px;
+			@include media-breakpoint-up(md) {
+				margin: 0 auto 40px;
+			}
+		}
+		.tm_pb_testimonial_description{
+			order: 2;
+			&_inner{
+				padding: 0;
+				width: auto !important;
+				box-sizing: border-box;
+				@include media-breakpoint-up(lg) {
+				}
+			}
+			p{
+				margin-bottom: 1.1em;
+			}
+		}
+		.tm_pb_testimonial_author {
+			display: inline;
+			margin-top: 0;
+			position: relative;
+			&:before {
+				content: '';
+				display: block;
+			}
+			em{
+				margin: 0 6px 0 0;
+			}
+		}
+		.tm_pb_testimonial_job_title{
+			position: relative;
+		}
+		.tm_pb_testimonial_meta {}
+		&.tm_pb_testimonial_no_bg {
+			padding: 21px 0 0;
+		}
+	}
+}

@@ -1,0 +1,40 @@
+.post {
+	&-author {
+		&-bio {
+			margin: 2em 0;
+		}
+		&__holder {
+			padding: 1em;
+
+			@include media-breakpoint-up(xl) {
+				padding: 2.9em 2em 0em;
+			}
+		}
+		&__avatar {
+			float: left;
+			margin: 1em 1em 1em 0;
+
+			@include media-breakpoint-up(xl) {
+				margin: 0 4.3em 1em 0;
+			}
+			.avatar {
+				width: 70px;
+				vertical-align: top;
+				border-radius: 50%;
+
+				@include media-breakpoint-up(xl) {
+					width: auto;
+				}
+			}
+		}
+		&__content {
+			padding-bottom: 25px;
+		}
+		&__title {
+			@include media-breakpoint-up(lg) {
+				line-height: 1.4;
+				margin: 20px 0;
+			}
+		}
+	}
+}

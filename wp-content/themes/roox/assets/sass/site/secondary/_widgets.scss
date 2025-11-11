@@ -1,0 +1,49 @@
+.widget {
+	&-title {
+		line-height: 1.2;
+		margin: 0 0 1em 0;
+		.footer-area & {
+			margin: 0 0 1.1em 0;
+		}
+		@include font-size(1.375);
+		@include media-breakpoint-up(lg) {
+			@include font-size(1.875);
+		}
+	}
+	& + .widget {
+		margin-top: 1em;
+
+		@include media-breakpoint-up(md) {
+			margin-top: 3.222em;
+		}
+	}
+	.footer-area & {
+		margin-top: 1.5em;
+		@include media-breakpoint-up(md) {
+			margin-top: 3em;
+		}
+	}
+
+	.sidebar & {
+		padding-top: 40px;
+		border-top: 2px solid $color__background-hr;
+	}
+	.footer-area & {
+		p {
+			@include font-size(1);
+			margin-bottom: 10px;
+		}
+	}
+	&:last-child {
+		.widget-area & {
+			margin-bottom: 1em;
+
+			@include media-breakpoint-up(md) {
+				margin-bottom: 2em;
+			}
+		}
+	}
+	select {
+		max-width: 100%;
+	}
+}

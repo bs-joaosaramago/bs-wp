@@ -1,0 +1,21 @@
+#tm_builder_outer_content .tm_pb_promo_description h2{
+	line-height: 1.35em;
+	margin-bottom: 31px;
+}
+#tm_builder_outer_content .tm_pb_cta {
+	padding: 30px 20px 50px;
+	@include media-breakpoint-up(lg) {
+		padding: 50px 70px 70px;
+	}
+}
+
+.tm_pb_promo, .invert.tm_pb_promo, .invert .tm_pb_promo {
+	.tm_pb_button, .tm_pb_button:active {
+		box-shadow: none;
+	}
+}
+
+.invert .cta-form_submit.btn,
+.invert .cta-form_submit.btn:focus {
+	box-shadow: none;
+}

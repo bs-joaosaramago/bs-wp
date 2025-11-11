@@ -1,0 +1,31 @@
+#tm_builder_outer_content .tm_pb_promo {
+	color: $regular_accent_color_5;
+}
+
+
+#tm_builder_outer_content .tm_pb_cta.tm_pb_promo .tm_pb_promo_button,
+#tm_builder_outer_content .tm_pb_cta.tm_pb_promo .tm_pb_promo_button:active {
+	color: $invert_accent_color_1;
+	background-color: $regular_link_color;
+}
+
+#tm_builder_outer_content .tm_pb_cta.tm_pb_promo .tm_pb_button:hover {
+	box-shadow: 0 0 10px $regular_link_hover_color;
+	background-color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .invert.tm_pb_promo .tm_pb_promo_button,
+#tm_builder_outer_content .invert.tm_pb_promo .tm_pb_promo_button:active,
+#tm_builder_outer_content .invert .tm_pb_promo .tm_pb_promo_button,
+#tm_builder_outer_content .invert .tm_pb_promo .tm_pb_promo_button:active {
+	background-color: transparent;
+	box-shadow: 0 0 0 $regular_link_color;
+	color: $invert_accent_color_1;
+}
+
+#tm_builder_outer_content .invert.tm_pb_promo .tm_pb_promo_button:hover,
+#tm_builder_outer_content .invert .tm_pb_promo .tm_pb_promo_button:hover {
+	color: $regular_accent_color_1;
+	background-color: $invert_link_color;
+	border-color: $invert_link_color;
+}

@@ -1,0 +1,105 @@
+.comments {
+	&-area {
+		position: relative;
+		margin-bottom: 1em;
+		@include media-breakpoint-up(lg) {
+			margin-bottom: 2em;
+		}
+		.comments-title{
+			margin-bottom: 1.4em;
+		}
+	}
+}
+
+.comment {
+	&-list {
+		margin: 0;
+		padding: 0 0 20px;
+		list-style: none;
+		.children {
+			margin-left: 0;
+			padding-left: 10px;
+			list-style: none;
+			@include media-breakpoint-up(lg) {
+				padding-left: 30px;
+			}
+			@include media-breakpoint-up(xl) {
+				padding-left: 90px;
+			}
+		}
+	}
+	&-wrap {
+		padding-top: 5px;
+		padding-bottom: 11px;
+		@include media-breakpoint-up(lg) {
+			padding-top: 34px;
+		}
+	}
+	&-content {
+		a {
+			word-wrap: break-word;
+		}
+	}
+	&-body {
+		padding: 20px;
+		@include media-breakpoint-up(lg) {
+			padding: 42px 41px 23px 53px;
+		}
+		&__holder {
+			position: relative;
+			padding-right: 18px;
+		}
+		.avatar {
+			float: none;
+			width: 40px;
+			margin: 0 0 10px 0;
+			border-radius: 50%;
+			display: block;
+			@include media-breakpoint-up(lg) {
+				float: left;
+				width: auto;
+				margin: 0 48px 15px 0;
+			}
+		}
+		.fn {
+			margin-right: 10px;
+			font-weight: normal;
+			@include media-breakpoint-up(lg) {
+				margin-right: 25px;
+			}
+		}
+		.reply {
+			position: absolute;
+			z-index: 9;
+			top: 0;
+			right: 0;
+			transition: all 0.25s ease;
+		}
+	}
+	&-reply-link {
+		font-size: 22px;
+		.material-icons {
+			font-size: inherit;
+		}
+	}
+	&-date {
+		display: inline-block;
+		&__time {
+			display: inline-block;
+			vertical-align: top;
+		}
+		&:after{
+			content: "";
+			width: 3px;
+			height: 3px;
+			border-radius: 8px;
+			margin: 0 5px 3px 8px;
+			position: relative;
+			display: inline-block;
+		}
+	}
+}
+
+.bypostauthor {
+	display: block;
+}

@@ -1,0 +1,37 @@
+#tm_builder_outer_content {
+	.tm_pb_posts.tm_pb_module {
+		.tm-posts_title_group {
+			.tm-posts_supertitle {}
+			.tm-posts_title {}
+			.tm-posts_title_divider
+			.tm-posts_subtitle {
+				background: $color__background-hr;
+			}
+		}
+		.tm-posts_listing {}
+		.tm-posts_item {
+
+			.btn {
+				i {
+					vertical-align: middle;
+					margin-left: 4px;
+				}
+			}
+			.tm-posts_item_title {}
+			.tm-posts_item_meta {
+				&>a {
+					margin: 0 5px 0 0; 
+				}
+			}
+			.tm-posts_item {}
+			.tm-posts_item_excerpt {}
+		}
+		.navigation.pagination {
+			.nav-links a.page-number {
+				padding: 0;
+				width: 62px;
+				height: 62px;
+			}
+		}
+	}
+}

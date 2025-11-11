@@ -1,0 +1,60 @@
+#tm_builder_outer_content {
+	.tm_pb_countdown_timer.tm_pb_module {
+		padding: 30px 1% 25px;
+		@include media-breakpoint-up(lg) {
+			padding: 49px 1% 34px;
+		}
+		&.tm_pb_countdown_timer_circle_layout  {
+			.values {
+				margin-bottom: 10px;
+				.value {
+					@include font-size(1.25);
+					line-height: 1em;
+					@include media-breakpoint-up(lg) {
+						@include font-size(2.5);
+					}
+				}
+			}
+			.sep {
+				display: none;
+				@include media-breakpoint-up(lg) {
+					display: inline-block;
+					margin: 0 7px; 
+				}
+			}
+		}
+		.tm_pb_countdown_timer_container {
+			h4 {}
+			.section {
+				&.values {
+					.value {
+						@include font-size(1.875);
+						.tm_pb_countdown_timer_circle_layout & {
+							@include font-size(1.25);
+							line-height: 1em;
+						}
+						@include media-breakpoint-up(lg) {
+							@include font-size(2.5);
+						}
+						@include media-breakpoint-up(xl) {
+							@include font-size(3.75);
+						}
+					}
+					.label {
+						text-transform: uppercase;
+						@include font-size(0.65);
+						@include media-breakpoint-up(xl) {
+							@include font-size(0.875);
+						}
+					}
+				}
+				&.sep {
+					@include font-size(1.875);
+					@include media-breakpoint-up(lg) {
+						@include font-size(3);
+					}
+				}
+			}
+		}
+	}
+}

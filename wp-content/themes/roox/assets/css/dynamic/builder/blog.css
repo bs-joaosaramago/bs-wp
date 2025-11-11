@@ -1,0 +1,15 @@
+#tm_builder_outer_content .tm_pb_blog .entry-title a{
+	color: $regular_h1_color;
+}
+#tm_builder_outer_content .tm_pb_blog .entry-title a:hover{
+	color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .tm_pb_blog .tm_pb_post_meta a{
+	color: $regular_text_color;
+}
+
+#tm_builder_outer_content .tm_pb_blog .published, 
+#tm_builder_outer_content .tm_pb_blog .tm_pb_post_meta a:hover{
+	color: $regular_accent_color_1;
+}

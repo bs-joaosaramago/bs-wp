@@ -1,0 +1,32 @@
+.site-footer.centered {
+	text-align: center;
+	.site-info {
+		.footer-logo {
+			margin: 0 0 25px;
+		}
+		&__mid-box {
+			margin-bottom: 22px;
+		}
+	}
+	.social-list {
+		margin-bottom: 0;
+	}
+	.footer-area {
+		text-align: left; 
+	}	
+	.footer {
+		&-copyright {
+			display: inline-block;
+			vertical-align: middle;
+		}
+		&-menu {
+			display: inline-block;
+			vertical-align: middle;
+
+			@include media-breakpoint-up(xl) {
+				margin-top: 0;
+				margin-bottom: 0;
+			}
+		}
+	}
+}

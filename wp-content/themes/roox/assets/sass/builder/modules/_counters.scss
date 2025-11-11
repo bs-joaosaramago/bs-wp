@@ -1,0 +1,19 @@
+#tm_builder_outer_content {
+	.tm_pb_counters.tm_pb_module {
+		.tm_pb_counter {
+			&_amount {
+				border-radius: 30px;
+				@include font-size(1);
+				line-height: 1.3em;
+				padding: 1px 10px 1px 1px;
+			}
+			&_title {
+				@include font-size(1.125);
+				margin-bottom: 11px;
+			}
+			&_container {
+				border-radius: 30px;
+			}
+		}
+	}
+}

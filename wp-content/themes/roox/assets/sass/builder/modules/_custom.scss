@@ -1,0 +1,16 @@
+#tm_builder_outer_content {
+	.info-box {
+		.tm_pb_image img{
+			border-radius: 100%;
+		}
+		h2{
+			margin-bottom: 2px;
+			@include media-breakpoint-down(md) {
+				margin-top: 20px;
+			}
+			a:hover{
+				opacity: .5;
+			}
+		}
+	}
+}

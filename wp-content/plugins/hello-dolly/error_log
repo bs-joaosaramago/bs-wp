@@ -1,0 +1,8 @@
+[18-Sep-2023 14:22:29 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/plugins/hello-dolly/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/plugins/hello-dolly/hello.php on line 69
+[14-Feb-2025 13:10:41 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/plugins/hello-dolly/hello.php:69
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/plugins/hello-dolly/hello.php on line 69

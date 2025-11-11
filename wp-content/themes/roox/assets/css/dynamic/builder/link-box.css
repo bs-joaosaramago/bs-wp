@@ -1,0 +1,9 @@
+#tm_builder_outer_content .invert .tm_pb_link_box p {
+	color: $invert_accent_color_1;
+}
+.tm_pb_link_box {
+	border-color: #ececec;
+}
+.tm_builder_outer_content .tm_pb_link_box:hover {
+	box-shadow: 0 0 38px rgba(0,0,0,0.06);
+}

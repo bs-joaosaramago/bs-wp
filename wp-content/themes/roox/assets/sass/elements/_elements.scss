@@ -1,0 +1,126 @@
+html {
+	box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after { /* Inherit box-sizing to make it easier to change the property for components that leverage other behavior; see http://css-tricks.com/inheriting-box-sizing-probably-slightly-better-best-practice/ */
+	box-sizing: inherit;
+}
+
+img {
+	height: auto; /* Make sure images are scaled correctly. */
+	max-width: 100%; /* Adhere to container width. */
+}
+
+blockquote, q {
+	quotes: none;
+	&:before,
+	&:after {
+		content: '';
+	}
+}
+
+blockquote {
+	position: relative;
+	margin: 0 0 1em;
+	padding: 6px 0 13px 30px;
+	@include media-breakpoint-up(md) {
+		padding: 6px 0 13px 72px;
+	}
+	.single-post & {
+		padding: 13px 0 13px 30px;
+		@include font-size(1.125);
+		@include media-breakpoint-up(md) {
+			padding: 13px 0 13px 50px;
+			@include font-size(1.625);
+		}
+	}
+	.widget-area & {
+		@include font-size(1.125);
+		padding: 0 0 0 37px;
+		margin-bottom: 0; 
+		cite {
+			padding: 9px 0 2px 3px;
+		}
+		&:before {
+			top: 1px;
+		}
+	}
+	.post_format-post-format-quote & {
+		padding: 13px 0 13px 30px;
+		@include media-breakpoint-up(md) {
+			padding: 15px 0 13px 74px;
+		}
+	}
+	.entry-title {
+		.blog & {
+			margin: 12px 0 8px;
+		}
+	}
+
+	p {
+		margin: 0;
+		position: relative;
+		& + p {
+			margin-top: 1em;
+		}
+	}
+
+	cite {
+		display: block;
+		padding: 19px 0 2px 3px;
+		&:before {
+			content: "";
+			width: 15px;
+			height: 2px;
+			margin-right: 8px;
+			position: relative;
+			display: inline-block;
+			transform: translateY(-5px);
+		}
+	}
+
+	&:before {
+		@include font-awesome-icon();
+		content: "\f10d";
+		position: absolute;
+		@include font-size(1.125);
+		top: 11px;
+		left: 0;
+		@include media-breakpoint-up(lg) {
+			@include font-size(2.25);
+			left: 0;
+		}
+		.widget-area & {
+			@include font-size(1.375);	
+		}
+	}
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	margin: 2.358em 0 2.3em;
+	clear: both;
+}
+
+/*--------------------------------------------------------------
+## Lists
+--------------------------------------------------------------*/
+@import "lists";
+
+/*--------------------------------------------------------------
+## Tables
+--------------------------------------------------------------*/
+@import "tables";
+
+/*--------------------------------------------------------------
+## Preloader
+--------------------------------------------------------------*/
+@import "page-preloader";
+
+/*--------------------------------------------------------------
+## ToTop button
+--------------------------------------------------------------*/
+@import "totop-button";

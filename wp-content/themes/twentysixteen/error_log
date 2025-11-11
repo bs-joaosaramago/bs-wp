@@ -1,0 +1,16 @@
+[27-Jun-2021 12:57:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/bluescr9/public_html/wp-content/themes/twentysixteen/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/bluescr9/public_html/wp-content/themes/twentysixteen/404.php on line 10
+[30-Aug-2022 18:13:41 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentysixteen/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentysixteen/404.php on line 10
+[05-Nov-2022 16:51:04 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentysixteen/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentysixteen/index.php on line 17
+[06-Nov-2022 03:08:55 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentysixteen/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentysixteen/index.php on line 17

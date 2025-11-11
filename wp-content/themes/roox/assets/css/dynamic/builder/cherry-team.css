@@ -1,0 +1,26 @@
+#tm_builder_outer_content .invert .tm_pb_cherry_team .cherry-team-filter_item.active a:hover {
+	border-color: $invert_link_color;
+	color: $invert_link_color;
+}
+
+#tm_builder_outer_content .invert .tm_pb_cherry_team .cherry-team-filter_item a:hover {
+	border-color: $invert_link_color;
+	color: $invert_link_color;
+}
+.team-single-item {
+	background-color: $regular_accent_color_1;
+}
+.team-single-item .team-meta_item.position{
+	font-weight: $h4_font_weight;
+}
+.single-team .team-single-item a {
+	color: $invert_link_color;
+}
+.invert .team-socials_item a:hover,
+.single-team .team-single-item a:hover,
+.single-team .team-single-item .team-socials a {
+	color: @alpha($invert_link_color,50);
+}
+.single-team .team-single-item .team-meta .team-contact-info .team-macros {
+	background-color: $regular_link_hover_color;
+}

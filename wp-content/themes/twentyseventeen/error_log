@@ -1,0 +1,8 @@
+[05-Mar-2022 15:49:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/bluescr9/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/bluescr9/public_html/wp-content/themes/twentyseventeen/404.php on line 13
+[30-Aug-2022 18:13:42 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentyseventeen/404.php on line 13

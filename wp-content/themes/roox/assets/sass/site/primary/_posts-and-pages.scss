@@ -1,0 +1,472 @@
+.page-content,
+.entry-summary {
+	margin: 1em 0 0;
+}
+
+.page {
+	#primary {
+		margin-top: 2.2em;
+	}
+	&.home #primary {
+		margin-top: 0;
+	}
+}
+
+.single, .blog, .search, .archive {
+	#primary, #sidebar {
+		margin-top: 2.2em;
+	}
+}
+
+.entry-content {
+	margin-top: 0;
+}
+.single .no-thumb .entry-content {
+	padding-top: 1.5em;
+}
+.card-columns {
+	padding-top: 3em;
+}
+.taxonomy-description {
+	margin-bottom: 30px;
+}
+/*--------------------------------------------------------------
+### Hentry (WordPress native CSS-class for post/page article)
+--------------------------------------------------------------*/
+
+.hentry {
+	position: relative;
+	.posts-list & {
+		&:not(:first-child) {
+			margin-top: 30px;
+			padding-top: 19px;
+			border-top: 2px solid $color__background-hr;
+
+			@include media-breakpoint-up(md) {
+				margin-top: 60px;
+				padding-top: 39px;
+			}
+		}
+	}
+	.posts-list--grid-2-cols & {
+		&:nth-child(2) {
+			@include media-breakpoint-up(md) {
+				border: none;
+				margin-top: 0;
+				padding-top: 0;
+			}
+		}
+	}
+	.posts-list--grid-3-cols & {
+		&:nth-child(2),
+		&:nth-child(3) {
+			@include media-breakpoint-up(lg) {
+				border: none;
+				margin-top: 0;
+				padding-top: 0;
+			}
+		}
+	}
+	.posts-list--masonry-2-cols &,
+	.posts-list--masonry-3-cols & {
+		margin-top: 0;
+		margin-bottom: 30px;
+		padding-top: 0;
+		padding-bottom: 40px;
+		border-top: none;
+		border-bottom: 2px solid $color__background-hr;
+
+		&:not(:first-child) {
+			margin-top: 0;
+			margin-bottom: 30px;
+			padding-top: 0;
+			padding-bottom: 40px;
+			border-top: none;
+			border-bottom: 2px solid $color__background-hr;
+		}
+	}
+	.posts-list--vertical-justify & {
+		&:nth-child(2) {
+			@include media-breakpoint-up(md) {
+				border: none;
+				margin-top: 0;
+				padding-top: 0;
+			}
+		}
+	}
+
+	@include media-breakpoint-up(lg) {
+		.single & {
+			margin-bottom: 0;
+		}
+	}
+
+	@include card;
+	&:last-child {
+		.posts-list & {
+			margin-bottom: 3em;
+		}
+	}
+	.card-columns & {
+		margin-top: 0;
+		margin-bottom: 3em;
+	}
+	&.page {
+		margin-bottom: 0;
+	}
+}
+
+/*--------------------------------------------------------------
+### Entry (header, content, footer)
+--------------------------------------------------------------*/
+.entry {
+	&-title {
+		.blog &, .archive &{
+			margin: 12px 0 23px;
+		}
+
+		.blog .post_format-post-format-quote & {
+			margin: 12px 0 8px;
+		}
+		.single & {
+			line-height: 1.2em;
+			margin-top: 33px;
+			margin-bottom: 15px;
+		}
+		&:first-child {
+			.entry-header & {
+				margin-top: 0;
+			}
+		}
+		.posts-list--default & {
+			@include media-breakpoint-up(lg) {
+				font-size: 30px;
+			}
+		}
+	}
+	&-meta {
+		.entry-summary + &,
+		.entry-content + & {
+			margin-top: 1em;
+		}
+	}
+	&-summary,
+	&-content {
+		p strong > span {
+			float: left;
+			font-size: 38px;
+			line-height: 1.2em;
+			margin-right: 8px;
+			@include media-breakpoint-up(md) {
+				font-size: 240px;
+				line-height: 0.85;
+				margin-right: 14px;
+			}
+		}
+		.posts-list & {
+			display: none;
+
+			@include media-breakpoint-up(md) {
+				display: block;
+			}
+		}
+		.post-list__item & {
+			margin-top: 0;
+			p {
+				margin: 1em 0 0;
+			}
+		}
+	}
+	&-footer {
+		position: relative;
+		margin-top: 0;
+		.btn {
+			float: left;
+		}
+		.single & {
+			padding-top: 10px;
+		}
+	}
+}
+
+/*--------------------------------------------------------------
+### Post attributes (thumbnail, meta)
+--------------------------------------------------------------*/
+.post {
+	&-thumbnail {
+		&__link {
+			@include hover_post_thumbnail();
+			&.post-thumbnail--small {
+				display: block;
+				margin-bottom: 15px;
+				text-align: center;
+				@include media-breakpoint-up(lg) {
+					float: left;
+					margin-right: 30px;
+					text-align: left;
+				}
+			}
+		}
+		&__img {
+			display: inline-block;
+			vertical-align: top;
+			.entry-header + .post-thumbnail > & {
+				margin-top: 20px;
+				margin-bottom: 30px;
+			}
+		}
+		&--fullwidth {
+			.posts-list & {
+				display: block;
+				margin-bottom: 1em;
+
+				@include media-breakpoint-up(lg) {
+					margin-bottom: 20px;
+				}
+			}
+		}
+	}
+	&__cats {
+		position: relative;
+		overflow: hidden;
+		margin-bottom: 10px; 
+		.format-audio &,
+		.format-quote & {
+			margin-bottom: 19px;
+		}
+
+		a {
+			line-height: 22px;
+			margin: 0 1px 1px 0;
+			padding: 1px 4px;
+			vertical-align: top;
+			float: left;
+			text-decoration: none;
+			text-transform: lowercase;
+			@include font-size(0.75);
+			@include media-breakpoint-up(md) {
+				padding: 3px 9px;	
+				@include font-size(1.125);
+			}
+			.posts-list--grid-3-cols &, 
+			.posts-list--grid-2-cols &,
+			.posts-list--masonry-2-cols &,
+			.posts-list--masonry-3-cols & {
+				@include font-size(0.75);
+				padding: 1px 4px;
+				@include media-breakpoint-up(xl) {
+					padding: 3px 9px;
+					@include font-size(1.125);
+				}
+			}
+
+		}
+		.post-thumbnail--fullwidth + & {
+			.has-post-thumbnail & {
+				position: absolute;
+				z-index: 99;
+				top: 10px;
+				left: 10px;
+
+				@include media-breakpoint-up(lg) {
+					top: 30px;
+					left: 30px;
+					.posts-list--grid-3-cols &, 
+					.posts-list--grid-2-cols &,
+					.posts-list--masonry-2-cols &,
+					.posts-list--masonry-3-cols & {
+						top: 10px;
+						left: 10px;
+					}
+				}
+			}
+		}
+		.post-format-wrap & {
+			position: absolute;
+			z-index: 99;
+			top: 10px;
+			left: 10px;
+
+			@include media-breakpoint-up(lg) {
+				top: 30px;
+				left: 30px;
+			}
+		}
+	}
+	&__date,
+	&__comments,
+	&__tags {
+		.material-icons,
+		.fa {
+			font-size: 16px;
+			margin-right: 10px;
+			vertical-align: middle;
+			.invert & {
+				color: inherit;
+			}
+		}
+		a {
+			text-decoration: none;
+		}
+		.blog &, .archive & { 
+			margin-right: 0;
+			margin-left: 4px;
+			&:before {
+				content: "";
+				width: 3px;
+				height: 3px;
+				border-radius: 8px;
+				margin: 0 7px 3px 0; 
+				position: relative;
+				display: inline-block;
+			}
+		}
+	}
+	&__date,
+	&__comments {
+		margin-right: 15px;
+		.single & {
+			margin-right: 0;
+			margin-left: 4px;
+			&:before {
+				content: "";
+				width: 3px;
+				height: 3px;
+				border-radius: 8px;
+				margin: 0 7px 3px 0; 
+				position: relative;
+				display: inline-block;
+			}
+		}
+	}
+	&__tags {
+		margin-top: .5em;
+		.single-post & {
+			margin-top: 0;
+		}
+		.blog & { 
+			margin-right: 0;
+			margin-left: 4px;
+		}
+	}
+	.entry-meta span:first-child {
+		.single &, .blog & { 
+			margin-left: 0; 
+			&:before {
+				display: none;
+			}
+		}
+	}
+	&ed-by__author {
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+}
+.comments-area .children article.comment-body  {
+	background-color: transparent;
+}
+
+/*--------------------------------------------------------------
+### Read More button
+--------------------------------------------------------------*/
+.btn {
+	.posts-list__item & {
+		@include media-breakpoint-down(lg) {
+			padding: 0;
+		}
+		&__text {
+			@include media-breakpoint-down(lg) {
+				display: none;
+			}
+		}
+		&__icon,
+		.material-icons,
+		.fa {
+			@include media-breakpoint-down(lg) {
+				line-height: 46px;
+				width: 46px;
+				height: 46px;
+				color: inherit;
+			}
+			@include media-breakpoint-up(lg) {
+				display: none;
+			}
+		}
+	}
+	.posts-list__item & {
+		.posts-list--default:not(.two-sidebars) & {
+			@include media-breakpoint-up(lg) {
+				padding: $button__indents;
+			}
+			&__text {
+				@include media-breakpoint-up(lg) {
+					display: inline-block
+				}
+			}
+			&__icon,
+			.material-icons,
+			.fa {
+				@include media-breakpoint-up(lg) {
+					display: none;
+				}
+			}
+		}
+	}
+}
+/*--------------------------------------------------------------
+### Related posts
+--------------------------------------------------------------*/
+.post {
+	&__date,
+	&__comments {
+		.single .related-posts & {
+			margin-right: 15px;
+			margin-left: 0px;
+		}
+	}
+	&__cats{
+		.single .related-post .post-thumbnail__img + &, .single .related-post .post-thumbnail__link + & {
+			position: absolute;
+			z-index: 99;
+			top: 10px;
+			left: 40px;
+			right: 40px;
+		}
+	}
+}
+.single .related-posts {
+	margin-bottom: 3em;
+	.entry-title {
+		margin: 10px 0;
+	}
+	.post-thumbnail__img {
+		width: 100%;
+		height: auto;
+		@include media-breakpoint-up(sm){
+			width: auto;
+			height: auto;
+		}
+
+	}
+	.entry {
+		&-header span {
+			display: block;
+		}
+		&-meta {
+			margin-top: 0;
+		}
+		&-content p{
+			margin-bottom: 0.7em;
+		}
+	}
+	.post__date, .post__comments {
+		&:before {
+			display: none;
+		}
+	}
+}
+/*--------------------------------------------------------------
+### Sticky Post
+--------------------------------------------------------------*/
+@import "sticky";

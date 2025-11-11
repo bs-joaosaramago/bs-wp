@@ -1,0 +1,33 @@
+.footer-menu {
+	margin: 0;
+	&__items {
+		display: flex;
+		margin: 0;
+		padding-left: 0;
+		list-style: none;
+		li {
+			margin-top: 0;
+		}
+		flex-wrap: wrap;
+		justify-content: center;
+		.menu-item {
+			display: flex;
+			padding: 0 5px;
+			align-items: flex-start;
+			position: relative;
+			&:before {
+				display: none;
+				height: 14px;
+				width: 1px;
+				content: "";
+				margin: 5px 10px 0 0px;
+				@include media-breakpoint-up(sm) {
+					display: inline-block;
+				}
+			}
+			a {
+				text-decoration: none;
+			}
+		}
+	}
+}

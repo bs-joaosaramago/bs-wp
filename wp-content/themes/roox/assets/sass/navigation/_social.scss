@@ -1,0 +1,117 @@
+.social-list {
+	.menu-item {
+		margin: 0;
+		@include media-breakpoint-up(md) {
+			margin: 0 0 0 15px;
+		}
+		&:first-child{
+			margin: 0;
+		}
+		&::before {
+			display: none;
+		}
+		> a {
+			display: block;
+			text-decoration: none;
+			text-align: center;
+			&:hover {
+				text-decoration: none;
+			}
+			&:focus {
+				outline: none;
+			}
+			
+			&[href*="codepen.io"]::before         { @extend .fontawesome_icon; content: '\f1cb'; }
+			&[href*="digg.com"]::before           { @extend .fontawesome_icon; content: '\f1a6'; }
+			&[href*="dropbox.com"]::before        { @extend .fontawesome_icon; content: '\f16b'; }
+			&[href*="flickr.com"]::before         { @extend .fontawesome_icon; content: '\f16e'; }
+			&[href*="github.com"]::before         { @extend .fontawesome_icon; content: '\f09b'; }
+			&[href*="pinterest.com"]::before      { @extend .fontawesome_icon; content: '\f0d2'; }
+			&[href*="getpocket.com"]::before      { @extend .fontawesome_icon; content: '\f265'; }
+			&[href*="reddit.com"]::before         { @extend .fontawesome_icon; content: '\f1a1'; }
+			&[href*="skype.com"]::before,
+			&[href*="skype:"]::before             { @extend .fontawesome_icon; content: '\f17e'; }
+			&[href*="stumbleupon.com"]::before    { @extend .fontawesome_icon; content: '\f1a4'; }
+			&[href*="vimeo.com"]::before          { @extend .fontawesome_icon; content: '\f27d'; }
+			&[href*="wordpress.org"]::before,
+			&[href*="wordpress.com"]::before      { @extend .fontawesome_icon; content: '\f19a'; }
+			&[href*="youtube.com"]::before        { @extend .fontawesome_icon; content: '\f167'; }
+			&[href*="amazon.com"]::before         { @extend .fontawesome_icon; content: '\f270'; }
+			&[href*="tripadvisor"]::before        { @extend .fontawesome_icon; content: '\f262'; }
+			&[href*="ycombinator.com"]::before    { @extend .fontawesome_icon; content: '\f23b'; }
+			&[href*="xing.com"]::before           { @extend .fontawesome_icon; content: '\f168'; }
+			&[href*="yahoo."]::before             { @extend .fontawesome_icon; content: '\f19e'; }
+			&[href*="vine.co"]::before            { @extend .fontawesome_icon; content: '\f1ca'; }
+			&[href*="weibo.com"]::before          { @extend .fontawesome_icon; content: '\f18a'; }
+			&[href*="trello.com"]::before         { @extend .fontawesome_icon; content: '\f181'; }
+			&[href*="steampowered.com"]::before   { @extend .fontawesome_icon; content: '\f1b6'; }
+			&[href*="soundcloud.com"]::before     { @extend .fontawesome_icon; content: '\f1be'; }
+			&[href*="spotify.com"]::before        { @extend .fontawesome_icon; content: '\f1bc'; }
+			&[href*="stackexchange.com"]::before  { @extend .fontawesome_icon; content: '\f18d'; }
+			&[href*="stackoverflow.com"]::before  { @extend .fontawesome_icon; content: '\f16c'; }
+			&[href*="slideshare.net"]::before     { @extend .fontawesome_icon; content: '\f1e7'; }
+			&[href*="slack.com"]::before          { @extend .fontawesome_icon; content: '\f198'; }
+			&[href*="skyatlas.com"]::before       { @extend .fontawesome_icon; content: '\f216'; }
+			&[href*="last.fm"]::before            { @extend .fontawesome_icon; content: '\f202'; }
+			&[href*="jsfiddle.net"]::before       { @extend .fontawesome_icon; content: '\f1cc'; }
+			&[href*="bitbucket.org"]::before      { @extend .fontawesome_icon; content: '\f171'; }
+			&[href*="codepen.io"]::before         { @extend .fontawesome_icon; content: '\f1cb'; }
+			&[href*="codiepie.com"]::before       { @extend .fontawesome_icon; content: '\f284'; }
+			&[href*="connectdevelop.com"]::before { @extend .fontawesome_icon; content: '\f20e'; }
+			&[href*="dashcube.com"]::before       { @extend .fontawesome_icon; content: '\f210'; }
+			&[href*="contao.org"]::before         { @extend .fontawesome_icon; content: '\f26d'; }
+			&[href*="delicious.com"]::before      { @extend .fontawesome_icon; content: '\f1a5'; }
+			&[href*="deviantart.com"]::before     { @extend .fontawesome_icon; content: '\f1bd'; }
+			&[href*="vk.com"]::before             { @extend .fontawesome_icon; content: '\f189'; }
+			&[href*="dribbble.com"]::before       { @extend .glypho_icon; content: '\e010'; }
+			&[href*="facebook.com"]::before       { @extend .glypho_icon; content: '\e012'; }
+			&[href*="plus.google.com"]::before    { @extend .glypho_icon; content: '\e017'; }
+			&[href*="instagram.com"]::before      { @extend .glypho_icon; content: '\e01e'; }
+			&[href*="linkedin.com"]::before       { @extend .glypho_icon; content: '\e024'; }
+			&[href*="twitter.com"]::before        { @extend .glypho_icon; content: '\e03b'; }
+			&[href*="tumblr.com"]::before         { @extend .glypho_icon; content: '\e03a'; }
+			&[href*="behance.net"]::before        { @extend .glypho_icon; content: '\e001'; }
+			&::before{
+				@include transition(all 0.3s ease);
+			}
+		}
+	}
+	&--text {
+		.menu-item {
+			> a {
+				&::before {
+					display: none;
+				}
+			}
+		}
+	}
+	&--widget {
+		a {
+			opacity: 1;
+			.invert & {
+				opacity: 1;
+			}
+		}
+	}
+}
+.glypho_icon{
+	@include font-glypho-icon();
+	@include font-size(1.875);
+	display: block;
+	margin: auto;
+	.social-list--text & {
+		display: none;
+	}
+}
+.fontawesome_icon{
+	@include font-awesome-icon();
+	@include font-size(1.5);
+	display: block;
+	margin: auto;
+	width: 30px;
+	height: 30px;
+	line-height: 30px; 
+	.social-list--text & {
+		display: none;
+	}
+}

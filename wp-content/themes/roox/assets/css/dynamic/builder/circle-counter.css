@@ -1,0 +1,16 @@
+#tm_builder_outer_content .tm_pb_module.tm_pb_circle_counter .percent {
+	color: $regular_accent_color_2;
+}
+
+#tm_builder_outer_content .tm_pb_circle_counter .tm_pb_circle_counter_bar .percent p{
+	font-weight: $breadcrumbs_font_weight;
+}
+
+#tm_builder_outer_content .tm_pb_module.tm_pb_circle_counter .percent + * {
+	color: $regular_accent_color_1;
+}
+
+#tm_builder_outer_content .invert .tm_pb_circle_counter .tm_pb_circle_counter_bar .percent p,
+#tm_builder_outer_content .invert .tm_pb_module.tm_pb_circle_counter .percent + * {
+	color: $invert_accent_color_1;
+}

@@ -1,0 +1,65 @@
+#tm_builder_outer_content .tm_pb_cherry_services .services-item .title_wrap a{
+	font-weight: $h3_font_weight;
+	line-height: $h3_line_height;
+}
+#tm_builder_outer_content .invert .tm_pb_cherry_services .services-item .title_wrap a:hover{
+	color: @alpha($invert_link_color, 70);
+}
+
+#tm_builder_outer_content .template-listed-services .services-item:before{
+	font-weight: $h6_font_weight;
+	font-family: $h6_font_family;
+	border-bottom: 3px solid $invert_accent_color_1;
+}
+
+.cherry-services.template-default .services-item .title_wrap a {
+	color: $regular_accent_color_1;
+}
+
+.cherry-services.template-default .services-item .title_wrap a:hover {
+	color: $regular_accent_color_5;
+}
+
+.cherry-services .template-single p strong {
+	font-weight: $h4_font_weight;
+}
+
+.template-single .head_wrap {
+	background-color: $regular_accent_color_1;
+}
+.service-features_row:before {
+	border-bottom: 3px solid $invert_accent_color;
+}
+
+.features_bg_color { 
+	background-color: $regular_accent_color_1;
+}
+
+.cta-form_submit.btn {
+	color: $invert_accent_color_1;
+	background-color: $regular_link_color ;
+}
+
+.cta-form_submit.btn:after {
+	color: $invert_accent_color_1;
+}
+
+.cta-form_submit.btn:hover {
+	box-shadow: 0 0 10px $regular_link_hover_color;
+	background-color: $regular_link_hover_color;
+}
+
+.cta-form_submit.btn:hover:after {
+	color: $regular_accent_color_1;
+}
+.invert .cta-form_submit.btn,
+.invert .cta-form_submit.btn:focus {
+	color: $regular_accent_color_5;
+	background-color: $invert_link_color;
+}
+
+.invert .cta-form_submit.btn:hover {
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 30);
+	box-shadow: 0 0 10px @alpha($invert_link_color, 30);
+}

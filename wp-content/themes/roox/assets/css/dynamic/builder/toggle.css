@@ -1,0 +1,19 @@
+#tm_builder_outer_content .tm_pb_toggle .tm_pb_toggle_content {
+	background-color: $invert_accent_color_1;
+}
+
+#tm_builder_outer_content .tm_pb_toggle.tm_pb_toggle_close {
+	background-color: $regular_link_color;
+}
+
+#tm_builder_outer_content .tm_pb_toggle.tm_pb_toggle_open {
+	background-color: $regular_link_hover_color;
+}
+
+#tm_builder_outer_content .tm_pb_toggle .tm_pb_toggle_title,
+#tm_builder_outer_content .tm_pb_toggle .tm_pb_toggle_title::before {
+	color: $invert_text_color;
+}
+#tm_builder_outer_content .tm_pb_toggle .tm_pb_toggle_title {
+	font-weight: $breadcrumbs_font_weight;
+}

@@ -1,0 +1,66 @@
+/* #Main Menu */
+.main-navigation .menu > li > a,
+.main-navigation ul ul a {
+	font-style: $main_menu_font_style;
+	font-weight: $main_menu_font_weight;
+	font-size: $main_menu_font_size{px};
+	line-height: $main_menu_line_height;
+	font-family: @font_family( $main_menu_font_family );
+	letter-spacing: $main_menu_letter_spacing{px};
+	color: $regular_accent_color_5;
+}
+.main-navigation .menu > li > a:hover,
+.main-navigation .menu > li.menu-hover > a,
+.main-navigation .menu > li.current_page_item > a,
+.main-navigation .menu > li.current_page_ancestor > a,
+.main-navigation .menu > li.current-menu-item > a,
+.main-navigation .menu > li.current-menu-ancestor > a {
+	color: $regular_accent_color_1;
+}
+.main-navigation .sub-menu {
+	background: $invert_accent_color_2;
+}
+
+.main-navigation .sub-menu > li > a:hover,
+.main-navigation .sub-menu > li.menu-hover > a,
+.main-navigation .sub-menu > li.current_page_item > a,
+.main-navigation .sub-menu > li.current_page_ancestor > a,
+.main-navigation .sub-menu > li.current-menu-item > a,
+.main-navigation .sub-menu > li.current-menu-ancestor > a {
+	color: $regular_link_color;
+}
+.menu-item__desc {
+	color: $title_attributes_color;
+	font-weight: $body_font_weight;
+}
+
+.main-navigation.stuckMenu.isStuck {
+	background-color: $invert_accent_color_1;
+}
+
+/* #Inverted Main Menu */
+.invert .main-navigation .menu > li > a:hover,
+.invert .main-navigation .menu > li.menu-hover > a,
+.invert .main-navigation .menu > li.current_page_item > a,
+.invert .main-navigation .menu > li.current_page_ancestor > a,
+.invert .main-navigation .menu > li.current-menu-item > a,
+.invert .main-navigation .menu > li.current-menu-ancestor > a,
+.invert .main-navigation .menu > li > a,
+.invert .main-navigation .menu > li::after  {
+	color: $invert_accent_color_1;
+}
+.invert .main-navigation .sub-menu > li > a:hover,
+.invert .main-navigation .sub-menu > li::after,
+.invert .main-navigation .sub-menu > li.menu-hover > a,
+.invert .main-navigation .sub-menu > li.current_page_item > a,
+.invert .main-navigation .sub-menu > li.current_page_ancestor > a,
+.invert .main-navigation .sub-menu > li.current-menu-item > a,
+.invert .main-navigation .sub-menu > li.current-menu-ancestor > a {
+	color: $regular_accent_color_1;
+}
+
+/* #Footer Menu */
+.footer-menu__items li.current-menu-item a,
+.footer-menu__items li.current_page_item a {
+	color: $regular_text_color;
+}

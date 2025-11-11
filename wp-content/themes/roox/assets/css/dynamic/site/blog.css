@@ -1,0 +1,48 @@
+.single .entry-title,
+.blog .entry-title,
+.archive .entry-title {
+	color: $regular_accent_color_1;
+}
+.blog .entry-title a:hover {
+	color: $regular_accent_color_6;
+}
+.pagination .nav-links a.page-numbers.next,
+.pagination .nav-links a.page-numbers.prev {
+	font-weight: $h3_font_weight;
+	color: $invert_link_color;
+	background-color: $regular_link_hover_color;
+}
+
+.pagination .nav-links a.page-numbers.next:hover,
+.pagination .nav-links a.page-numbers.prev:hover{
+	font-weight: $h3_font_weight;
+	background-color: $regular_accent_color_5;
+	color: $invert_link_color;
+}
+
+.pagination .nav-links a.page-numbers:hover,
+.pagination .nav-links .current {
+	color: $regular_link_hover_color;
+	background-color: transparent;
+	font-weight: $breadcrumbs_font_weight;
+}
+
+.pagination .nav-links a.page-numbers,
+.pagination .page-numbers.dots {
+	font-weight: $breadcrumbs_font_weight;
+	color: $regular_accent_color_5;
+	background-color: transparent;
+}
+
+.invert .pagination .nav-links a.page-numbers{
+	font-weight: $h3_font_weight;
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 40);
+}
+
+.invert .pagination .nav-links a.page-numbers:hover,
+.invert .pagination .nav-links .current{
+	color: $invert_link_hover_color;
+	font-weight: $h3_font_weight;
+	background-color: $invert_link_color;
+}

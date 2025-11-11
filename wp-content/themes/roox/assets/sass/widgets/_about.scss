@@ -1,0 +1,35 @@
+.widget-about {
+	.sidebar & {
+		text-align: center;
+		padding-top: 0;
+		margin-top: 30px;
+		@include media-breakpoint-up(__logo) {
+			margin-top: 3.222em;
+		}
+		.widget-about__content {
+			padding: 1px 20px 25px;
+			@include media-breakpoint-up(xl) {
+				padding: 1px 70px 40px;
+			}
+			h4 {
+				margin-bottom: 30px;
+			}
+		}
+	}
+	&__logo {
+		margin-bottom: 32px;
+	}
+	&__logo-img {
+		vertical-align: top;
+		.sidebar & {
+			@include media-breakpoint-down(lg) {
+				width: 100%;
+			}
+		}
+	}
+	.tm_builder_inner_content{
+		p{
+			@include font-size(1.125);
+		}
+	}
+}

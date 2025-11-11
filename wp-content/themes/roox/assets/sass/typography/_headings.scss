@@ -1,0 +1,33 @@
+h1{
+	margin: 15px 0 38px;
+}
+h2 {
+	margin: 33px 0 31px;
+	& + p{
+		margin-bottom: 22px;
+	}
+}
+h3 {
+	margin: 20px 0;
+	& + p{
+		margin-bottom: 24px;
+	}
+}
+h4 {
+	margin: 20px 0 11px;
+	& + p{
+		margin-bottom: 12px;
+	}
+}
+h5 {
+	margin: 12px 0 11px;
+	& + p{
+		margin-bottom: 32px;
+	}
+}
+h6 {
+	margin: 20px 0 32px;
+	& + p{
+		margin-bottom: 33px;
+	}
+}

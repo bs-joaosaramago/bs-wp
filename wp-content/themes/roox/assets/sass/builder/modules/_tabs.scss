@@ -1,0 +1,211 @@
+#tm_builder_outer_content {
+	.tm_pb_tabs.tm_pb_module {
+		.tm_pb_tabs_controls {
+			counter-reset: list;
+			border: none;
+			&:before, &:after {
+				content: "";
+				position: absolute;
+				bottom: 0;
+				width: 50%;
+				height: 2px;
+				left: 0;
+				z-index: -1;
+				display: none;
+				@include media-breakpoint-up(md) {
+					display: block;
+				}
+				.position-one-right-sidebar & {
+					@include media-breakpoint-down(lg) {
+						display: none;
+					}
+				}
+			}
+			&:after {
+				height: 2px;
+				left: auto;
+				right: 0;
+				visibility: visible;
+			}
+			@include media-breakpoint-up(md) {
+				display: flex;
+				flex-direction: row;
+				flex-wrap: nowrap;
+				justify-content: center;
+				align-content: center;
+				align-items: center;
+				text-align: center;
+				height: 100%;
+				position: relative;
+			}
+			li {
+				position: relative;
+				display: block;
+				margin: 0;
+				padding: 15px;
+				min-height: auto;
+				@include transition(all 0.3s ease);
+				.position-one-right-sidebar & {
+					padding: 10px;
+					display: flex;
+					flex-direction: row;
+					flex-wrap: wrap;
+					justify-content: center;
+					align-content: center;
+					align-items: center;
+					text-align: center;
+					min-height: 70px;
+					@include media-breakpoint-up(md) {
+						padding: 50px 15px 15px;
+						flex-basis: 30%; 
+						align-self: flex-end;
+					}
+				}
+				@include media-breakpoint-up(md) {
+					order: 1;
+					flex: 0 1 auto;
+					align-self: auto;
+					min-height: auto;
+				}
+				@include media-breakpoint-up(lg) {
+					padding: 70px 20px 15px;
+					flex-basis: 25%; 
+					align-self: flex-end;
+				}
+				@include media-breakpoint-up(xl) {
+					padding: 113px 20px 36px;
+					flex-basis: 25%; 
+					align-self: flex-end;
+				}
+				&:after{
+					width: 100%;
+					height: 0;
+					content: "";
+					bottom: 0;
+					left: 0;
+					position: absolute;
+					z-index: -1;
+					@include transition(all 0.4s ease-out);
+				}
+				&:hover:after, &.tm_pb_tab_active:after{
+					height: 100%;
+					@include transition(all 0.3s ease-out);
+				}
+				a{
+					&:before{
+						list-style: decimal-leading-zero;
+						content: counter(list, decimal-leading-zero) "/";
+						counter-increment: list;
+						position: relative;
+						display: inline-block;
+						margin: 0 10px 0 0;
+						top: 0;
+						@include font-size(0.875);
+						text-align: left;
+						@include media-breakpoint-up(lg) {
+							top: -10px;
+							@include font-size(1.1);
+						}
+					}
+					@include font-size(1);
+					.position-one-right-sidebar & {
+						line-height: 1.2em;
+					}
+					@include media-breakpoint-up(lg) {
+						@include font-size(1.5);
+						.position-one-right-sidebar & {
+							@include font-size(1);
+						}
+					}
+					@include media-breakpoint-up(xl) {
+						@include font-size(1.875);
+						.position-one-right-sidebar & {
+							@include font-size(1.25);
+						}
+					}
+				}
+				&.tm_pb_tab_active {
+					bottom: 0;
+				}
+			}
+		}
+		.tm_pb_all_tabs {
+			padding: 0 35px;
+			@include media-breakpoint-up(md) {
+				padding: 30px 15px;
+				.position-one-right-sidebar & {
+					padding: 10px;
+				}
+			}
+			@include media-breakpoint-up(lg) {
+				padding: 60px 89px;
+				.position-one-right-sidebar & {
+					padding: 9px 41px;
+				}
+			}
+			.tm_pb_tab {
+				h1{
+					padding-top: 0;
+					@media (min-width: 1500px) {
+						padding-top: 149px;
+					}
+				}
+				h2{
+					.position-one-right-sidebar & {
+						padding-top: 0;
+						@media (min-width: 1500px) {
+							padding-top: 100px;
+						}
+					}
+				}
+				p{
+					line-height: 1.7em;
+					.position-one-right-sidebar & {
+						@include font-size(0.75);
+					}
+					@media (max-width: 768px) {
+						&:first-child{
+							margin: 0 -35px; 
+						}
+					}
+				}
+
+				@include media-breakpoint-up(md) {
+
+				}
+				.alignleft {
+					margin: 0 60px 15px 0;
+					.position-one-right-sidebar & {
+						margin: 0 37px 15px 0;
+					}
+					@media (max-width: 1350px) {
+						margin: 0 30px 15px 0;
+						float: left;
+						width: 50%;
+					}
+					@media (max-width: 768px) {
+						margin: 0 0 15px 0;
+						width: 100%;
+						float: none;
+					}
+				}
+				.alignright {
+					margin: 0 0 15px 60px;
+					.position-one-right-sidebar & {
+						margin: 0 0 15px 37px;
+					}
+					@media (max-width: 1350px) {
+						margin: 0 0 15px 30px;
+						float: right;
+						width: 50%;
+					}
+					@media (max-width: 768px) {
+						margin: 0 0 15px 0;
+						width: 100%;
+						float: none;
+					}
+				}
+			}
+		}
+	}
+}

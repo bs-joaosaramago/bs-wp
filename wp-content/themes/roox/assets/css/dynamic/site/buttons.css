@@ -1,0 +1,94 @@
+/* #Button Appearance Styles (regular scheme) */
+.btn, .submit {
+	font-family: @font_family($button_font_family);
+	font-weight: $button_font_weight;
+	color: $invert_accent_color_1;
+	background-color: $regular_link_color ;
+}
+.btn-default,
+.btn-primary,
+.btn-secondary,
+.btn-default:hover,
+.btn-primary:hover,
+.btn-secondary:hover {
+	color: $invert_link_color;
+}
+.btn-default {
+	background-color: $regular_link_color;
+	border-color: $regular_link_color;
+}
+.btn-default:hover {
+	background-color: $regular_link_hover_color;
+	border-color: $regular_link_hover_color;
+}
+
+.btn-primary,
+.btn-primary:focus {
+	color: $invert_accent_color_1;
+	background-color: $regular_link_color ;
+}
+.btn-primary:hover {
+	box-shadow: 0 0 10px $regular_link_hover_color;
+	background-color: $regular_link_hover_color;
+}
+.btn-secondary,
+.btn-secondary:focus{
+	background-color: $regular_link_hover_color;
+}
+.btn-secondary:hover{
+	background-color: $regular_link_color;
+	box-shadow: 0 0 10px $regular_link_color;
+}
+.comment-form .submit,
+.comment-form .submit:focus {
+	background-color: $regular_link_hover_color;
+	box-shadow: 0 0 0 $regular_link_color;
+}
+.comment-form .submit:hover {
+	background-color: $regular_link_color;
+	box-shadow: 0 0 10px $regular_link_color;
+}
+
+.error-404.not-found .page-content > a.btn.btn-primary,
+.error-404.not-found .page-content > a.btn.btn-primary:focus {
+	background-color: $regular_accent_color_1;
+}
+.error-404.not-found .page-content > a.btn.btn-primary:hover {
+	background-color: $regular_link_hover_color;
+	box-shadow: 0 0 10px $regular_link_hover_color;
+}
+
+/* #Button Appearance Styles (invert scheme) */
+.invert .btn-default ,
+.invert .btn-default:focus{
+	color: $regular_link_color;
+	background-color: $invert_link_color;
+	border-color: $invert_link_color;
+}
+.invert .btn-default:hover {
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 30);
+	box-shadow: 0 0 10px @alpha($invert_link_color, 30);
+}
+.invert .btn-primary,
+.invert .btn-primary:focus {
+	color: $regular_link_color;
+	background-color: $invert_accent_color_1;
+	border-color: $invert_accent_color_1;
+}
+.invert .btn-primary:hover {
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 30);
+	box-shadow: 0 0 10px @alpha($invert_link_color, 30);
+}
+.invert .btn-secondary,
+.invert .btn-secondary:focus {
+	color: $regular_link_color;
+	background-color: $invert_accent_color_2;
+	border-color: $invert_accent_color_2;
+}
+.invert .btn-secondary:hover {
+	color: $invert_link_color;
+	background-color: @alpha($invert_link_color, 30);
+	box-shadow: 0 0 10px @alpha($invert_link_color, 30);
+}

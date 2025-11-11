@@ -1,0 +1,101 @@
+/* #Paginations */
+.page-numbers,
+.page-links a {
+	color: $regular_accent_color_2;
+}
+a.page-numbers:hover,
+.page-numbers.current,
+.page-links a:hover,
+.page-links > .page-links__item {
+	color: $regular_accent_color_1;
+	background: $regular_accent_color_3;
+}
+.page-numbers.next,
+.page-numbers.prev {
+	color: $invert_link_color;
+	background: $regular_accent_color_1;
+}
+.page-numbers.next:hover,
+.page-numbers.prev:hover {
+	color: $invert_link_color;
+	background: $regular_accent_color_2;
+}
+
+/* #Post navigation */
+.navigation.post-navigation {
+	border-top: 3px solid $invert_accent_color_2;
+	border-bottom: 3px solid $invert_accent_color_2;
+}
+
+.post-navigation .nav-previous a, .post-navigation .nav-next a {
+	font-style: $h4_font_style;
+	font-weight: $h4_font_weight;
+	font-size: $h4_font_size{px};
+	font-family: @font_family( $h4_font_family );
+}
+@media (max-width: 1200px) {
+	.post-navigation .nav-previous a, .post-navigation .nav-next a {
+		font-size: @font_size($h6_font_size, multiple, ceil, 0.82)px;
+	}
+}	
+.post-navigation a .meta-nav {
+	color: $regular_accent_color_5;
+}
+.post-navigation a .post-title {
+	color: $regular_link_color;
+}
+.post-navigation a:before {
+	color: $invert_accent_color_1;
+	background-color: $regular_link_color;
+}
+.post-navigation a:hover:before {
+	color: $invert_accent_color_1;
+	background-color: $regular_link_hover_color;
+}
+.post-navigation a:hover .post-title{
+	color: $regular_link_hover_color;
+}
+
+.page-links > .page-links__item {
+	color: $invert_accent_color_1;
+}
+
+.page-links > a .page-links__item {
+	color: $regular_link_hover_color;
+}
+
+.page-links > a:hover .page-links__item {
+	color: $invert_accent_color_1;
+}
+
+/* #Breadcrumbs */
+.breadcrumbs__item {
+	font-style: $breadcrumbs_font_style;
+	font-weight: $breadcrumbs_font_weight;
+	font-size: $breadcrumbs_font_size{px};
+	line-height: $breadcrumbs_line_height;
+	font-family: @font_family( $breadcrumbs_font_family );
+	letter-spacing: $breadcrumbs_letter_spacing{px};
+}
+.breadcrumbs__item-link {
+	color: $regular_accent_color_5;
+}
+.breadcrumbs__item-link:hover {
+	color: $regular_link_hover_color;
+}
+.breadcrumbs__item-target {
+	color: $regular_accent_color_1;
+}
+
+/*  #Menu toggle */
+.menu-toggle{
+	font-weight: $h4_font_weight;
+	font-family: @font_family( $h4_font_family );
+	color: $regular_accent_color_5;
+}
+.main-navigation .menu > li .sub-menu-toggle::before{
+	color: $regular_accent_color_1;
+}
+.main-navigation{
+	color: $invert_accent_color_2;
+}

@@ -1,0 +1,35 @@
+button,
+input[type='button'],
+input[type='reset'],
+input[type='submit'] {
+	@include btn;
+}
+
+// General styles
+.btn{
+	text-decoration: none;
+	@include btn;
+	@include border-radius;
+	@include media-breakpoint-down(md) {
+		@include font-size(1);
+	}
+	&:hover {
+		text-decoration: none;
+	}
+	&:focus {
+		outline: none;
+		box-shadow: 0 0 10px;
+	}
+	&-fullwidth {
+		width: 100%;
+	}
+}
+
+// Header booking header button
+.btn.booking{
+	white-space: nowrap;
+	@media (max-width: 1680px) {
+		@include font-size(1);
+		padding: $button__indents_sm;
+	}
+}

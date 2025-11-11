@@ -1,0 +1,128 @@
+[27-Apr-2022 01:33:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[04-Jul-2022 17:14:05 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[04-Jul-2022 17:14:29 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[30-Aug-2022 18:13:47 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[04-Nov-2022 14:21:41 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[17-Dec-2023 02:34:14 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[04-Jan-2024 13:50:53 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[24-Jan-2024 17:46:36 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[26-Jan-2024 11:51:26 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[28-Jan-2024 21:55:13 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[02-May-2024 06:36:19 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/404.php on line 10
+[02-Sep-2024 05:32:42 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php:144
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php on line 144
+[14-Sep-2024 07:30:11 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php:144
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php on line 144
+[05-Nov-2024 02:39:12 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php:144
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php on line 144
+[20-Nov-2024 18:57:00 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php:144
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php on line 144
+[27-Jan-2025 20:17:37 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php:144
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php on line 144
+[30-Jan-2025 03:32:08 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php:144
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php on line 144
+[17-Feb-2025 10:41:32 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php:144
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/functions.php on line 144
+[21-Aug-2025 10:07:29 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[21-Aug-2025 17:23:24 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[21-Aug-2025 20:07:34 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[22-Aug-2025 12:05:29 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[09-Sep-2025 00:59:30 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[11-Sep-2025 09:22:28 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[14-Sep-2025 10:06:55 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[18-Sep-2025 11:59:41 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[04-Oct-2025 01:41:26 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[13-Oct-2025 10:39:10 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[16-Oct-2025 15:50:10 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[21-Oct-2025 22:48:02 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[22-Oct-2025 21:59:00 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17
+[08-Nov-2025 08:50:52 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php:17
+Stack trace:
+#0 {main}
+  thrown in /home4/bluescr9/public_html/wp-content/themes/twentytwenty/index.php on line 17

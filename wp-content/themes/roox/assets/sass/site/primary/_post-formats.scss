@@ -1,0 +1,224 @@
+.post {
+	/* Audio */
+	&.format-audio {
+		.wp-audio-shortcode {
+			.single &{
+				margin: 20px 0; 
+			}
+		}
+		.post-format-audio {
+			padding: 20px;
+			@include media-breakpoint-up(lg) { 
+				padding: 29px 50px 58px;
+			}
+		}
+		.post-format-audio {
+			margin-bottom: 20px;
+			text-align: center;
+			.post-format-audio-description {
+				font-weight: bold;
+				max-width: 400px;
+				text-transform: uppercase;
+				margin: 0 auto; 
+				h5 {
+					line-height: 1.300em;
+				}
+			}
+			.post-format-audio-caption {
+				margin: 15px 0 29px;
+			}
+		}
+	}
+	/* Gallery */
+	&-gallery {
+		margin-bottom: 1em;
+
+		@include media-breakpoint-up(lg) {
+			margin-bottom: 2em;
+		}
+		.entry-content & {
+			margin-top: 10px;
+		}
+		&__image {
+			display: block;
+			margin: auto;
+		}
+		&__button-next,
+		&__button-prev {
+			top: 50%;
+			display: none;
+			width: 30px;
+			height: 30px;
+			margin-top: -15px;
+			text-align: center;
+			background-image: none;
+			border-radius: 100%;
+			@include transition(all 0.3s ease);
+			@include media-breakpoint-up(md) {
+				width: 64px;
+				height: 64px;
+				margin-top: -32px;
+			}
+		}
+		&__button-prev {
+			left: 10px;
+			@include media-breakpoint-up(lg) {
+				left: 40px;
+			}
+		}
+		&__button-next {
+			right: 10px;
+			@include media-breakpoint-up(lg) {
+				right: 40px;
+			}
+		}
+		.material-icons,
+		.fa {
+			line-height: 30px;
+			@include font-size(0.875);
+			@include media-breakpoint-up(md) {
+				line-height: 64px;
+				@include font-size(2.5);
+			}
+		}
+		&__slide {
+			&.swiper-slide:hover {
+				&:hover {
+					background-color: transparent;
+				}
+			}
+		}
+		&__caption {
+			position: absolute;
+			right: 0;
+			bottom: 0;
+			left: 0;
+			padding: 15px;
+			background: rgba(0,0,0,.5);
+		}
+		&__link {
+			display: block;
+		}
+	}
+	/* Link */
+	&-format-link {
+		display: inline-block;
+		margin: 10px 0;
+		padding: 10px 36px 10px 29px;
+		text-decoration: none;
+		.posts-list--grid-3-cols &, 
+		.posts-list--grid-2-cols &,
+		.posts-list--masonry-2-cols &,
+		.posts-list--masonry-3-cols & { 
+			padding: 10px;
+			@include font-size(0.75);
+			&:before {
+				display: none;
+			}
+			@include media-breakpoint-up(xl) {
+				padding: 10px 36px 10px 29px;
+				@include font-size(1.125);
+				&:before {
+					display: inline-block;
+				}
+			}
+		}
+		text-decoration: underline;
+		&:before {
+			display: inline-block;
+			margin: 0 5px 0 0;
+			content: 'insert_link';
+			vertical-align: middle;
+
+			@include material-icon();
+		}
+	}
+	&-thumbnail {
+		.has-thumb & {
+			position: relative;
+		}
+		&__format-link {
+			.has-thumb & {
+				position: absolute;
+				top: 50%;
+				right: 0;
+				bottom: 50%;
+				left: 0;
+				text-align: center;
+				.post-format-link {
+					margin: -20px 0 0 0;
+				}
+			}
+		}
+	}
+	/* Image */
+	&_format-post-format-image {
+		.post-format-wrap {
+			position: relative;
+		}
+	}
+	/* Quote */
+	&-format-quote {
+		background-color: transparent;
+	}
+
+	/* Video */
+	iframe {
+		.single-format-video & {
+			width: 100%;
+			margin-top: 15px;
+		}
+	}
+	&_format-post-format-video {
+		.entry-header {
+			padding: 20px 0 0;
+		}
+	}
+
+	/* Wrapper for non-image featured content */
+	&-featured-content {
+
+		.format-video & {
+			background: none;
+		}
+		.post__cats {
+			position: relative;
+			overflow: hidden;
+			margin-bottom: 19px;
+			font-size: 18px;
+			line-height: 22px;
+
+			.format-video & {
+				position: absolute;
+				top: 0;
+				left: 0;
+				margin: 10px;
+
+				@include media-breakpoint-up(lg) {
+					margin: 30px;
+				}
+				&:first-child {
+					position: static;
+				}
+			}
+		}
+	}
+	&.format-status {
+		.post__cats {
+			padding: 0 0 10px;
+		}
+	}
+}
+
+
+/* Aside */
+.format {
+	&-aside {
+		.entry-title {
+			.blog &,
+			.archive & {
+				display: none;
+			}
+		}
+	}
+}
